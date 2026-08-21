@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Lead follow-up SLA for home-services and solar",
+    "content": "The first five minutes after a lead arrives are the highest-converting window. Harvard Business Review research on lead response time shows that contacting a lead within 5 minutes can be up to 21x more effective than waiting 30 minutes. After 24 hours, conversion probability collapses. For solar companies, speed-to-lead is more important than ad creative once a form is submitted, because homeowners comparison-shop multiple installers the same day. A practical SLA: inbound paid leads contacted in under 15 minutes, all other new leads contacted within 24 hours, and a documented next step (call, SMS, or appointment) on every contacted record. Leads with no activity for 7 days should be recycled or enrolled in a cadence, not left in New.",
+    "metadata": {"topic": "sales_ops", "industry": "solar"}
+  },
+  {
+    "title": "Why appointment rate lags even when ad spend looks healthy",
+    "content": "A low appointment rate with healthy top-of-funnel spend is usually an operations problem, not a media problem. Typical failure modes: (1) paid leads sit in New with no owner, (2) reps cherry-pick high-score leads and ignore the rest, (3) after-hours form fills wait until the next business day, (4) no appointment-setting script or calendar link, (5) marketing and sales use different definitions of a qualified lead. Diagnose with three metrics: percent of leads never contacted, median hours to first contact by source, and appointment rate by source. If paid sources have high volume and low contact rates, pausing ads will reduce spend but will not fix the bottleneck. Fix follow-up first, then reallocate budget toward the source with the best contacted-to-appointment conversion.",
+    "metadata": {"topic": "diagnosis", "industry": "solar"}
+  },
+  {
+    "title": "Google Ads vs Meta Ads for residential solar lead quality",
+    "content": "For B2C solar in the United States, search intent on Google Ads typically converts to appointments at a higher rate than social ads because the homeowner is actively researching installers, tax credits, or roof suitability. Meta (Facebook/Instagram) often produces cheaper leads at lower intent; those leads require faster follow-up and tighter qualification questions. A common anti-pattern is scaling Meta spend because cost per lead looks attractive while sales complains about tire-kickers. Optimize to cost per appointment and cost per close, not cost per lead. If Meta CPL is similar to Google but appointment rate is materially lower, shift budget toward search and keep a smaller Meta prospecting budget only if a speed-to-lead SLA is in place.",
+    "metadata": {"topic": "paid_media", "industry": "solar"}
+  },
+  {
+    "title": "Referral and website leads as a quality benchmark",
+    "content": "Referral leads are a quality ceiling: they usually convert at 2-4x paid social because trust is pre-transferred. Website inbound (organic or direct) sits between search ads and social. Use referral appointment rate as the internal benchmark. If paid channels are far below referral performance after controlling for follow-up speed, the issue is lead quality. If paid and referral leads are contacted at very different speeds, the issue is process, not media. Never judge a source until you compare contacted leads only; uncontacted leads distort source scorecards.",
+    "metadata": {"topic": "attribution", "industry": "solar"}
+  },
+  {
+    "title": "Human-in-the-loop rules for revenue operations AI",
+    "content": "An operations agent may analyze data, retrieve playbooks, and propose actions. Humans retain approval for sensitive actions: changing ad budgets, pausing campaigns, sending bulk customer emails, bulk-updating CRM statuses, or assigning work to a sales team. Low-risk actions such as generating a ranked call list or a draft email can be prepared automatically and still require a click to execute. Every executed action must write an audit log with actor, timestamp, parameters, and result. The product is trust: the agent shows evidence, alternatives, and expected impact before asking for approval.",
+    "metadata": {"topic": "governance", "industry": "general"}
+  },
+  {
+    "title": "Solar sales cycle and appointment setting playbook",
+    "content": "Residential solar deals typically require a site-assessment or virtual consult before a proposal. The conversion path is lead -> first contact -> appointment set -> assessment held -> proposal -> close. Appointment rate is the first operational KPI because everything downstream depends on a calendar event. Best practices: offer two time windows in the first conversation, send a calendar invite immediately, SMS reminder 24 hours and 1 hour before, and recycle no-shows within 24 hours. If the team cannot call, use a same-day SMS plus a self-serve booking link. A 350-lead backlog with a low appointment rate almost always means the calendar is not being used as the system of record.",
+    "metadata": {"topic": "sales_playbook", "industry": "solar"}
+  },
+  {
+    "title": "Prioritizing a stale CRM backlog without burning the list",
+    "content": "When a CRM accumulates hundreds of untouched leads, do not blast the entire list. Score and slice: (1) paid leads from the last 48 hours — call now, (2) high lead-score New records from the last 14 days — call or SMS today, (3) 15-45 day New records — short recapture cadence (3 touches / 10 days), (4) older than 45 days — nurture or close-lost with a reason code. Cap daily new tasks per rep so the SLA is real. Creating follow-up tasks in CRM is a sensitive bulk action and should be approved by a sales manager, then written back as interactions so reporting stays honest.",
+    "metadata": {"topic": "backlog", "industry": "general"}
+  },
+  {
+    "title": "Connecting ad spend to CRM outcomes",
+    "content": "Monthly ad spend is wasted when CRM follow-up is missing. A practical wasted-spend estimate is: uncontacted paid leads * blended cost per lead. That number is not accounting-perfect, but it is directionally correct for an operator conversation. If a company spends $8,000 and produces roughly 250 paid leads, every uncontacted paid lead is roughly $30 of media that sales never touched. The first recommendation should usually be: stop the leak in follow-up, then reallocate budget. Cutting ads first treats the symptom and hides the operations failure.",
+    "metadata": {"topic": "unit_economics", "industry": "solar"}
+  }
+]

@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg15
+    container_name: flyhire-postgres
+    environment:
+      POSTGRES_DB: flyhire_db
+      POSTGRES_USER: flyhire_user
+      POSTGRES_PASSWORD: flyhire_pass
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ../dbeaver-scripts/01_create_tables.sql:/docker-entrypoint-initdb.d/01_create_tables.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U flyhire_user -d flyhire_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres_data:
