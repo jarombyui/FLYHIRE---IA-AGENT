@@ -25,3 +25,8 @@ def test_ensure_session_fills_defaults() -> None:
     state: dict = {}
     ensure_session(state)
     assert set(SESSION_DEFAULTS).issubset(state)
+    state["ui_job"]["status"] = "queued"
+    other: dict = {}
+    ensure_session(other)
+    assert other["ui_job"]["status"] == "idle"
+    assert state["ui_job"] is not other["ui_job"]

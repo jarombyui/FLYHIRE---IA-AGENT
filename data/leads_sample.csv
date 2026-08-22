@@ -1,351 +1,351 @@
 id,name,email,phone,status,source,created_at,last_contacted_at,appointment_booked,lead_score,estimated_value,notes
-1,Danielle Johnson,danielle.johnson1@example.com,+1-555-433-2181,New,Google Ads,2026-07-25 02:44:45.572091-05:00,,False,60,18000.0,Waiting in queue. Sales has not followed up.
-2,Brittany Johnson,brittany.johnson2@example.com,+1-555-133-8908,Contacted,Google Ads,2026-08-10 12:44:45.573130-05:00,2026-08-17 12:44:45.573130-05:00,False,85,8500.0,Reached once. No appointment set.
-3,James Santos,james.santos3@example.com,+1-555-863-7940,Contacted,Referrals,2026-07-15 13:44:45.573130-05:00,2026-07-22 13:44:45.573130-05:00,False,69,12000.0,Reached once. No appointment set.
-4,Katherine Moore,katherine.moore4@example.com,+1-555-654-2351,New,Google Ads,2026-08-15 18:44:45.573130-05:00,,False,30,8500.0,Waiting in queue. Sales has not followed up.
-5,Christopher Davis,christopher.davis5@example.com,+1-555-594-0781,New,Google Ads,2026-07-19 07:44:45.574095-05:00,,False,50,8500.0,Waiting in queue. Sales has not followed up.
-6,Teresa Gray,teresa.gray6@example.com,+1-555-849-5931,Contacted,Facebook Ads,2026-07-10 10:44:45.574095-05:00,2026-07-15 10:44:45.574095-05:00,False,55,12000.0,Reached once. No appointment set.
-7,Brandon Perez,brandon.perez7@example.com,+1-555-413-1647,Lost,Referrals,2026-07-07 11:44:45.574095-05:00,2026-07-20 11:44:45.574095-05:00,False,52,18000.0,Unresponsive or chose a competitor.
-8,Cynthia Diaz,cynthia.diaz8@example.com,+1-555-553-4192,Contacted,Google Ads,2026-07-25 03:44:45.575089-05:00,2026-07-31 03:44:45.575089-05:00,False,46,22000.0,Reached once. No appointment set.
-9,Amanda Sanchez,amanda.sanchez9@example.com,+1-555-764-8350,Qualified,Website,2026-08-04 09:44:45.575089-05:00,2026-08-09 09:44:45.575089-05:00,True,64,8500.0,Interested in a roof assessment.
-10,Jeremy Johnson,jeremy.johnson10@example.com,+1-555-564-1395,New,Referrals,2026-07-29 20:44:45.576085-05:00,,False,73,18000.0,Waiting in queue. Sales has not followed up.
-11,Jason Porter,jason.porter11@example.com,+1-555-724-2388,New,Referrals,2026-06-19 08:44:45.576085-05:00,,False,34,22000.0,Waiting in queue. Sales has not followed up.
-12,Jose Richards,jose.richards12@example.com,+1-555-965-3287,New,Google Ads,2026-07-26 18:44:45.576085-05:00,,False,56,8500.0,Waiting in queue. Sales has not followed up.
-13,Christopher Williams,christopher.williams13@example.com,+1-555-122-6916,Qualified,Facebook Ads,2026-07-05 05:44:45.576085-05:00,2026-07-06 05:44:45.576085-05:00,True,40,22000.0,Interested in a roof assessment.
-14,Patrick Ferrell,patrick.ferrell14@example.com,+1-555-848-0184,New,Referrals,2026-07-22 03:44:45.576085-05:00,,False,33,22000.0,Waiting in queue. Sales has not followed up.
-15,Kayla Peterson,kayla.peterson15@example.com,+1-555-462-7048,Qualified,Referrals,2026-07-08 04:44:45.577105-05:00,2026-07-12 04:44:45.577105-05:00,True,26,18000.0,Interested in a roof assessment.
-16,Kathleen Romero,kathleen.romero16@example.com,+1-555-148-9325,New,Website,2026-07-02 18:44:45.577105-05:00,,False,83,28000.0,Waiting in queue. Sales has not followed up.
-17,Kathryn Ryan,kathryn.ryan17@example.com,+1-555-809-5701,New,Google Ads,2026-08-14 01:44:45.577105-05:00,,False,47,28000.0,Waiting in queue. Sales has not followed up.
-18,Sarah Koch,sarah.koch18@example.com,+1-555-430-3911,New,Facebook Ads,2026-07-15 18:44:45.577105-05:00,,False,59,22000.0,Waiting in queue. Sales has not followed up.
-19,Jessica Cabrera,jessica.cabrera19@example.com,+1-555-822-7824,Contacted,Google Ads,2026-07-23 21:44:45.578090-05:00,2026-07-28 21:44:45.578090-05:00,False,86,18000.0,Reached once. No appointment set.
-20,Allison Obrien,allison.obrien20@example.com,+1-555-383-4657,New,Google Ads,2026-07-22 20:44:45.578090-05:00,,False,59,15000.0,Waiting in queue. Sales has not followed up.
-21,Rachel Hayes,rachel.hayes21@example.com,+1-555-331-5098,New,Facebook Ads,2026-08-03 12:44:45.578090-05:00,,False,60,18000.0,Waiting in queue. Sales has not followed up.
-22,Jerry Robinson,jerry.robinson22@example.com,+1-555-103-1051,Contacted,Website,2026-07-18 00:44:45.578090-05:00,2026-07-20 00:44:45.578090-05:00,False,73,15000.0,Reached once. No appointment set.
-23,Willie Ramirez,willie.ramirez23@example.com,+1-555-738-2997,New,Google Ads,2026-08-03 04:44:45.578090-05:00,,False,48,18000.0,Waiting in queue. Sales has not followed up.
-24,John Kennedy,john.kennedy24@example.com,+1-555-631-1656,Qualified,Google Ads,2026-08-12 03:44:45.579088-05:00,2026-08-15 03:44:45.579088-05:00,False,58,15000.0,Interested in a roof assessment.
-25,Robert Shields,robert.shields25@example.com,+1-555-010-6513,New,Google Ads,2026-07-27 06:44:45.579088-05:00,,False,26,22000.0,Waiting in queue. Sales has not followed up.
-26,James Herrera,james.herrera26@example.com,+1-555-262-4731,New,Google Ads,2026-07-19 08:44:45.579088-05:00,,False,35,12000.0,Waiting in queue. Sales has not followed up.
-27,Scott Callahan,scott.callahan27@example.com,+1-555-810-8013,Converted,Facebook Ads,2026-07-22 23:44:45.579088-05:00,2026-07-26 23:44:45.579088-05:00,True,55,28000.0,Closed won after site assessment.
-28,Gabriel Tucker,gabriel.tucker28@example.com,+1-555-360-2606,New,Google Ads,2026-07-28 23:44:45.579088-05:00,,False,82,8500.0,Waiting in queue. Sales has not followed up.
-29,Joseph Bowers,joseph.bowers29@example.com,+1-555-746-8723,Contacted,Referrals,2026-08-13 05:44:45.579088-05:00,2026-08-18 14:44:45.579088-05:00,False,53,18000.0,Reached once. No appointment set.
-30,Kenneth Novak,kenneth.novak30@example.com,+1-555-980-5009,New,Referrals,2026-08-03 05:44:45.580196-05:00,,False,72,18000.0,Waiting in queue. Sales has not followed up.
-31,Thomas Calhoun,thomas.calhoun31@example.com,+1-555-820-8121,Converted,Facebook Ads,2026-07-13 22:44:45.580196-05:00,2026-07-16 22:44:45.580196-05:00,True,69,18000.0,Closed won after site assessment.
-32,Brooke Leonard,brooke.leonard32@example.com,+1-555-361-9399,Contacted,Google Ads,2026-08-07 00:44:45.580196-05:00,2026-08-11 00:44:45.580196-05:00,False,59,15000.0,Reached once. No appointment set.
-33,Bernard Miller,bernard.miller33@example.com,+1-555-998-5435,New,Google Ads,2026-08-11 11:44:45.580196-05:00,,False,49,15000.0,Waiting in queue. Sales has not followed up.
-34,John Foster,john.foster34@example.com,+1-555-475-1079,New,Website,2026-08-02 21:44:45.580196-05:00,,False,48,12000.0,Waiting in queue. Sales has not followed up.
-35,Yolanda Ferrell,yolanda.ferrell35@example.com,+1-555-183-8425,Contacted,Google Ads,2026-08-11 23:44:45.580196-05:00,2026-08-17 23:44:45.580196-05:00,False,60,28000.0,Reached once. No appointment set.
-36,Nicole Suarez,nicole.suarez36@example.com,+1-555-542-7849,Contacted,Facebook Ads,2026-07-15 19:44:45.581177-05:00,2026-07-23 19:44:45.581177-05:00,False,61,8500.0,Reached once. No appointment set.
-37,Tonya Roman,tonya.roman37@example.com,+1-555-808-4124,New,Google Ads,2026-08-12 05:44:45.581177-05:00,,False,54,15000.0,Waiting in queue. Sales has not followed up.
-38,Darrell Rodriguez,darrell.rodriguez38@example.com,+1-555-824-4935,Qualified,Referrals,2026-08-07 05:44:45.581177-05:00,2026-08-12 05:44:45.581177-05:00,True,26,28000.0,Interested in a roof assessment.
-39,James Walters,james.walters39@example.com,+1-555-487-4016,Qualified,Facebook Ads,2026-08-16 13:44:45.581177-05:00,2026-08-18 13:44:45.581177-05:00,False,95,15000.0,Interested in a roof assessment.
-40,Maria Williams,maria.williams40@example.com,+1-555-524-2786,Contacted,Website,2026-06-17 11:44:45.581177-05:00,2026-06-21 11:44:45.581177-05:00,False,26,22000.0,Reached once. No appointment set.
-41,Ann Rodriguez,ann.rodriguez41@example.com,+1-555-280-5982,New,Facebook Ads,2026-07-18 23:44:45.581177-05:00,,False,81,15000.0,Waiting in queue. Sales has not followed up.
-42,Russell Williams,russell.williams42@example.com,+1-555-505-3315,Contacted,Facebook Ads,2026-08-07 13:44:45.582201-05:00,2026-08-09 13:44:45.582201-05:00,False,57,18000.0,Reached once. No appointment set.
-43,Kimberly Henson,kimberly.henson43@example.com,+1-555-692-3226,New,Google Ads,2026-07-23 12:44:45.582201-05:00,,False,76,18000.0,Waiting in queue. Sales has not followed up.
-44,Angel Doyle,angel.doyle44@example.com,+1-555-563-4216,New,Google Ads,2026-08-15 20:44:45.582201-05:00,,False,31,12000.0,Waiting in queue. Sales has not followed up.
-45,Monica Garrison,monica.garrison45@example.com,+1-555-337-5433,Converted,Google Ads,2026-08-13 20:44:45.583249-05:00,2026-08-15 20:44:45.583249-05:00,True,63,8500.0,Closed won after site assessment.
-46,Andrew Lee,andrew.lee46@example.com,+1-555-541-4586,New,Website,2026-08-02 21:44:45.583249-05:00,,False,78,22000.0,Waiting in queue. Sales has not followed up.
-47,Erin Anthony,erin.anthony47@example.com,+1-555-501-4294,New,Facebook Ads,2026-07-10 19:44:45.583249-05:00,,False,53,22000.0,Waiting in queue. Sales has not followed up.
-48,Benjamin Carlson,benjamin.carlson48@example.com,+1-555-556-9816,Contacted,Referrals,2026-07-25 00:44:45.584244-05:00,2026-08-02 00:44:45.584244-05:00,False,81,15000.0,Reached once. No appointment set.
-49,Rachel Lee,rachel.lee49@example.com,+1-555-060-8835,Contacted,Facebook Ads,2026-07-12 01:44:45.584244-05:00,2026-07-18 01:44:45.584244-05:00,False,64,22000.0,Reached once. No appointment set.
-50,Ryan Rush,ryan.rush50@example.com,+1-555-595-1484,Converted,Google Ads,2026-08-16 19:44:45.584244-05:00,2026-08-18 14:44:45.584244-05:00,True,37,12000.0,Closed won after site assessment.
-51,Elizabeth Nguyen,elizabeth.nguyen51@example.com,+1-555-482-3662,New,Facebook Ads,2026-08-02 12:44:45.584244-05:00,,False,45,12000.0,Waiting in queue. Sales has not followed up.
-52,Christina Turner,christina.turner52@example.com,+1-555-804-4369,Contacted,Google Ads,2026-08-12 21:44:45.585202-05:00,2026-08-14 21:44:45.585202-05:00,False,34,12000.0,Reached once. No appointment set.
-53,Catherine Morris,catherine.morris53@example.com,+1-555-773-8721,New,Facebook Ads,2026-07-23 00:44:45.585202-05:00,,False,85,15000.0,Waiting in queue. Sales has not followed up.
-54,Justin Beck,justin.beck54@example.com,+1-555-951-3433,New,Facebook Ads,2026-08-16 07:44:45.585202-05:00,,False,61,28000.0,Waiting in queue. Sales has not followed up.
-55,Dylan Williams,dylan.williams55@example.com,+1-555-791-7693,New,Google Ads,2026-08-09 00:44:45.585202-05:00,,False,34,28000.0,Waiting in queue. Sales has not followed up.
-56,Jennifer Cruz,jennifer.cruz56@example.com,+1-555-632-0163,Lost,Google Ads,2026-08-11 06:44:45.586247-05:00,2026-08-18 14:44:45.586247-05:00,False,50,18000.0,Unresponsive or chose a competitor.
-57,Gregory Rubio,gregory.rubio57@example.com,+1-555-870-8317,New,Google Ads,2026-08-01 07:44:45.586247-05:00,,False,44,15000.0,Waiting in queue. Sales has not followed up.
-58,Dennis Marshall,dennis.marshall58@example.com,+1-555-889-5798,New,Google Ads,2026-07-23 10:44:45.586247-05:00,,False,34,8500.0,Waiting in queue. Sales has not followed up.
-59,Ronald Meadows,ronald.meadows59@example.com,+1-555-727-7434,Converted,Facebook Ads,2026-08-08 05:44:45.586247-05:00,2026-08-09 05:44:45.586247-05:00,True,61,18000.0,Closed won after site assessment.
-60,Katie Boyd,katie.boyd60@example.com,+1-555-347-1434,Contacted,Facebook Ads,2026-07-20 05:44:45.586247-05:00,2026-07-26 05:44:45.586247-05:00,False,76,15000.0,Reached once. No appointment set.
-61,Matthew Orozco,matthew.orozco61@example.com,+1-555-122-3623,Contacted,Google Ads,2026-07-31 23:44:45.586247-05:00,2026-08-06 23:44:45.586247-05:00,False,81,8500.0,Reached once. No appointment set.
-62,Caleb Russell,caleb.russell62@example.com,+1-555-876-0366,Qualified,Referrals,2026-08-16 01:44:45.587246-05:00,2026-08-18 14:44:45.587246-05:00,True,66,22000.0,Interested in a roof assessment.
-63,Rebecca Silva,rebecca.silva63@example.com,+1-555-096-7054,New,Referrals,2026-08-03 20:44:45.587246-05:00,,False,27,28000.0,Waiting in queue. Sales has not followed up.
-64,Karen Castaneda,karen.castaneda64@example.com,+1-555-688-9373,Qualified,Referrals,2026-06-27 06:44:45.587246-05:00,2026-07-01 06:44:45.587246-05:00,True,30,12000.0,Interested in a roof assessment.
-65,Joshua Tucker,joshua.tucker65@example.com,+1-555-656-2729,Qualified,Google Ads,2026-08-04 06:44:45.587246-05:00,2026-08-08 06:44:45.587246-05:00,False,48,22000.0,Interested in a roof assessment.
-66,Amanda Meadows,amanda.meadows66@example.com,+1-555-990-1627,New,Facebook Ads,2026-07-18 12:44:45.587246-05:00,,False,85,15000.0,Waiting in queue. Sales has not followed up.
-67,Hunter Green,hunter.green67@example.com,+1-555-537-5564,New,Referrals,2026-07-23 04:44:45.587246-05:00,,False,66,28000.0,Waiting in queue. Sales has not followed up.
-68,Karen Decker,karen.decker68@example.com,+1-555-417-0805,Contacted,Website,2026-08-05 09:44:45.588246-05:00,2026-08-12 09:44:45.588246-05:00,False,67,18000.0,Reached once. No appointment set.
-69,Jeffrey Jones,jeffrey.jones69@example.com,+1-555-003-3092,Contacted,Facebook Ads,2026-07-18 05:44:45.588246-05:00,2026-07-20 05:44:45.588246-05:00,False,76,22000.0,Reached once. No appointment set.
-70,John Wells,john.wells70@example.com,+1-555-193-7452,Qualified,Google Ads,2026-08-04 12:44:45.588246-05:00,2026-08-07 12:44:45.588246-05:00,True,65,15000.0,Interested in a roof assessment.
-71,Catherine Stuart,catherine.stuart71@example.com,+1-555-124-1904,New,Google Ads,2026-07-25 02:44:45.588246-05:00,,False,90,8500.0,Waiting in queue. Sales has not followed up.
-72,Barbara Odonnell,barbara.odonnell72@example.com,+1-555-663-1931,New,Google Ads,2026-07-27 21:44:45.588246-05:00,,False,84,18000.0,Waiting in queue. Sales has not followed up.
-73,Heidi Turner,heidi.turner73@example.com,+1-555-919-0586,New,Google Ads,2026-08-17 08:44:45.589205-05:00,,False,91,15000.0,Waiting in queue. Sales has not followed up.
-74,Doris Jones,doris.jones74@example.com,+1-555-506-7165,New,Google Ads,2026-07-29 23:44:45.589205-05:00,,False,81,8500.0,Waiting in queue. Sales has not followed up.
-75,Cynthia Poole,cynthia.poole75@example.com,+1-555-262-8498,New,Facebook Ads,2026-08-05 06:44:45.589757-05:00,,False,95,12000.0,Waiting in queue. Sales has not followed up.
-76,Kim Marshall,kim.marshall76@example.com,+1-555-945-3147,New,Google Ads,2026-07-20 05:44:45.589757-05:00,,False,81,28000.0,Waiting in queue. Sales has not followed up.
-77,John Marshall,john.marshall77@example.com,+1-555-965-0752,New,Facebook Ads,2026-07-18 11:44:45.590305-05:00,,False,28,28000.0,Waiting in queue. Sales has not followed up.
-78,Tony Kelly,tony.kelly78@example.com,+1-555-454-9480,Contacted,Google Ads,2026-07-30 07:44:45.590305-05:00,2026-08-05 07:44:45.590305-05:00,False,45,15000.0,Reached once. No appointment set.
-79,Zachary Lee,zachary.lee79@example.com,+1-555-367-8377,New,Facebook Ads,2026-08-17 21:44:45.590305-05:00,,False,77,8500.0,Waiting in queue. Sales has not followed up.
-80,Shane Smith,shane.smith80@example.com,+1-555-436-3495,New,Google Ads,2026-08-11 11:44:45.591315-05:00,,False,84,8500.0,Waiting in queue. Sales has not followed up.
-81,Thomas Schmidt,thomas.schmidt81@example.com,+1-555-685-5744,New,Website,2026-05-28 10:44:45.591315-05:00,,False,88,28000.0,Waiting in queue. Sales has not followed up.
-82,John Martinez,john.martinez82@example.com,+1-555-351-8233,New,Website,2026-07-11 22:44:45.591315-05:00,,False,59,18000.0,Waiting in queue. Sales has not followed up.
-83,Joanna Hill,joanna.hill83@example.com,+1-555-989-4134,New,Website,2026-06-17 23:44:45.591315-05:00,,False,56,18000.0,Waiting in queue. Sales has not followed up.
-84,Jeremy White,jeremy.white84@example.com,+1-555-082-4008,New,Referrals,2026-07-14 10:44:45.591315-05:00,,False,74,12000.0,Waiting in queue. Sales has not followed up.
-85,Kelly Raymond,kelly.raymond85@example.com,+1-555-710-9477,New,Google Ads,2026-07-19 19:44:45.591315-05:00,,False,90,28000.0,Waiting in queue. Sales has not followed up.
-86,Scott Lopez,scott.lopez86@example.com,+1-555-047-1167,Contacted,Google Ads,2026-07-21 10:44:45.592360-05:00,2026-07-29 10:44:45.592360-05:00,False,33,15000.0,Reached once. No appointment set.
-87,Charles Soto,charles.soto87@example.com,+1-555-022-9413,Contacted,Website,2026-06-26 04:44:45.592360-05:00,2026-07-04 04:44:45.592360-05:00,False,89,15000.0,Reached once. No appointment set.
-88,David Duran,david.duran88@example.com,+1-555-999-3867,Qualified,Google Ads,2026-08-18 05:44:45.592360-05:00,2026-08-18 14:44:45.592360-05:00,False,63,22000.0,Interested in a roof assessment.
-89,Rebekah Evans,rebekah.evans89@example.com,+1-555-964-9909,New,Referrals,2026-07-18 10:44:45.592360-05:00,,False,82,22000.0,Waiting in queue. Sales has not followed up.
-90,Susan Garcia,susan.garcia90@example.com,+1-555-334-1232,New,Facebook Ads,2026-07-19 03:44:45.593358-05:00,,False,67,22000.0,Waiting in queue. Sales has not followed up.
-91,Andrea Moore,andrea.moore91@example.com,+1-555-679-7403,Contacted,Google Ads,2026-07-24 21:44:45.593358-05:00,2026-07-28 21:44:45.593358-05:00,False,73,18000.0,Reached once. No appointment set.
-92,Keith Campbell,keith.campbell92@example.com,+1-555-713-4936,Contacted,Referrals,2026-06-24 08:44:45.593358-05:00,2026-06-29 08:44:45.593358-05:00,False,55,22000.0,Reached once. No appointment set.
-93,Danny Walker,danny.walker93@example.com,+1-555-242-1024,New,Google Ads,2026-08-11 01:44:45.593358-05:00,,False,30,15000.0,Waiting in queue. Sales has not followed up.
-94,Brooke Holloway,brooke.holloway94@example.com,+1-555-471-7464,New,Google Ads,2026-07-25 23:44:45.593358-05:00,,False,73,18000.0,Waiting in queue. Sales has not followed up.
-95,Vincent Snyder,vincent.snyder95@example.com,+1-555-190-6594,Converted,Website,2026-05-25 18:44:45.594314-05:00,2026-05-26 18:44:45.594314-05:00,True,44,18000.0,Closed won after site assessment.
-96,Anthony Perez,anthony.perez96@example.com,+1-555-990-4902,New,Google Ads,2026-08-13 22:44:45.594314-05:00,,False,67,8500.0,Waiting in queue. Sales has not followed up.
-97,Thomas Pearson,thomas.pearson97@example.com,+1-555-429-6717,New,Google Ads,2026-07-22 00:44:45.594314-05:00,,False,37,22000.0,Waiting in queue. Sales has not followed up.
-98,Michael Cook,michael.cook98@example.com,+1-555-125-6746,Contacted,Facebook Ads,2026-07-20 14:44:45.594314-05:00,2026-07-28 14:44:45.594314-05:00,False,43,18000.0,Reached once. No appointment set.
-99,Lisa Pierce,lisa.pierce99@example.com,+1-555-715-4516,New,Facebook Ads,2026-07-08 10:44:45.594314-05:00,,False,34,18000.0,Waiting in queue. Sales has not followed up.
-100,Michelle Bryan,michelle.bryan100@example.com,+1-555-087-6038,Contacted,Referrals,2026-06-29 06:44:45.595316-05:00,2026-07-06 06:44:45.595316-05:00,True,68,22000.0,Reached once. No appointment set.
-101,Michael Avila,michael.avila101@example.com,+1-555-703-4824,New,Website,2026-06-28 18:44:45.595316-05:00,,False,35,15000.0,Waiting in queue. Sales has not followed up.
-102,Samuel Wolfe,samuel.wolfe102@example.com,+1-555-109-3248,Contacted,Google Ads,2026-07-21 21:44:45.595316-05:00,2026-07-28 21:44:45.595316-05:00,False,73,15000.0,Reached once. No appointment set.
-103,Alexander Russell,alexander.russell103@example.com,+1-555-317-1274,Converted,Website,2026-06-16 21:44:45.595316-05:00,2026-06-17 21:44:45.595316-05:00,True,29,22000.0,Closed won after site assessment.
-104,William Hill,william.hill104@example.com,+1-555-773-7826,New,Facebook Ads,2026-08-02 18:44:45.595316-05:00,,False,61,12000.0,Waiting in queue. Sales has not followed up.
-105,James Greene,james.greene105@example.com,+1-555-214-6584,New,Google Ads,2026-07-26 12:44:45.595316-05:00,,False,80,8500.0,Waiting in queue. Sales has not followed up.
-106,Lori Campbell,lori.campbell106@example.com,+1-555-499-7278,New,Referrals,2026-06-30 18:44:45.596321-05:00,,False,37,18000.0,Waiting in queue. Sales has not followed up.
-107,Todd Cook,todd.cook107@example.com,+1-555-867-5339,Lost,Referrals,2026-08-08 05:44:45.596321-05:00,2026-08-18 14:44:45.596321-05:00,False,28,8500.0,Unresponsive or chose a competitor.
-108,Patrick Chase,patrick.chase108@example.com,+1-555-605-7662,New,Facebook Ads,2026-08-15 05:44:45.596321-05:00,,False,70,15000.0,Waiting in queue. Sales has not followed up.
-109,Tyler Johnson,tyler.johnson109@example.com,+1-555-895-1718,Contacted,Website,2026-06-24 10:44:45.596321-05:00,2026-06-29 10:44:45.596321-05:00,False,56,22000.0,Reached once. No appointment set.
-110,Renee Smith,renee.smith110@example.com,+1-555-262-1745,New,Facebook Ads,2026-07-13 09:44:45.596321-05:00,,False,46,12000.0,Waiting in queue. Sales has not followed up.
-111,Cindy Sanders,cindy.sanders111@example.com,+1-555-158-6578,Qualified,Website,2026-08-07 19:44:45.596321-05:00,2026-08-09 19:44:45.596321-05:00,True,73,22000.0,Interested in a roof assessment.
-112,Barry Jones,barry.jones112@example.com,+1-555-431-6117,New,Referrals,2026-07-12 10:44:45.597311-05:00,,False,54,18000.0,Waiting in queue. Sales has not followed up.
-113,Garrett Evans,garrett.evans113@example.com,+1-555-005-0455,Qualified,Referrals,2026-07-09 06:44:45.597311-05:00,2026-07-10 06:44:45.597311-05:00,False,83,15000.0,Interested in a roof assessment.
-114,Ryan Sanchez,ryan.sanchez114@example.com,+1-555-692-2219,New,Google Ads,2026-08-04 05:44:45.597311-05:00,,False,94,12000.0,Waiting in queue. Sales has not followed up.
-115,Monica Harvey,monica.harvey115@example.com,+1-555-379-2374,Qualified,Facebook Ads,2026-08-14 00:44:45.597311-05:00,2026-08-17 00:44:45.597311-05:00,False,69,22000.0,Interested in a roof assessment.
-116,Steve Estrada,steve.estrada116@example.com,+1-555-748-2175,New,Google Ads,2026-08-05 06:44:45.597311-05:00,,False,83,15000.0,Waiting in queue. Sales has not followed up.
-117,Vanessa Evans,vanessa.evans117@example.com,+1-555-647-4367,New,Google Ads,2026-08-12 02:44:45.598312-05:00,,False,86,8500.0,Waiting in queue. Sales has not followed up.
-118,Daniel James,daniel.james118@example.com,+1-555-594-4064,New,Facebook Ads,2026-08-03 02:44:45.598312-05:00,,False,70,22000.0,Waiting in queue. Sales has not followed up.
-119,Alan Grimes,alan.grimes119@example.com,+1-555-097-4395,New,Facebook Ads,2026-07-31 05:44:45.598312-05:00,,False,27,28000.0,Waiting in queue. Sales has not followed up.
-120,Jeffery Lee,jeffery.lee120@example.com,+1-555-421-0470,Contacted,Facebook Ads,2026-07-24 06:44:45.598312-05:00,2026-08-01 06:44:45.598312-05:00,False,26,22000.0,Reached once. No appointment set.
-121,Bethany Oconnor,bethany.oconnor121@example.com,+1-555-145-6232,New,Google Ads,2026-07-28 13:44:45.598312-05:00,,False,88,15000.0,Waiting in queue. Sales has not followed up.
-122,Kristin Walter,kristin.walter122@example.com,+1-555-588-4247,Contacted,Google Ads,2026-07-25 07:44:45.599314-05:00,2026-08-01 07:44:45.599314-05:00,False,70,12000.0,Reached once. No appointment set.
-123,Tammy Phillips,tammy.phillips123@example.com,+1-555-517-1236,Contacted,Facebook Ads,2026-08-05 19:44:45.599314-05:00,2026-08-13 19:44:45.599314-05:00,False,57,28000.0,Reached once. No appointment set.
-124,Tammy Ballard,tammy.ballard124@example.com,+1-555-516-0481,Contacted,Facebook Ads,2026-07-07 10:44:45.599314-05:00,2026-07-14 10:44:45.599314-05:00,False,37,28000.0,Reached once. No appointment set.
-125,Shawn Chambers,shawn.chambers125@example.com,+1-555-496-5137,New,Facebook Ads,2026-08-16 05:44:45.599314-05:00,,False,81,8500.0,Waiting in queue. Sales has not followed up.
-126,Angel Henson,angel.henson126@example.com,+1-555-859-3174,Contacted,Facebook Ads,2026-07-12 03:44:45.599314-05:00,2026-07-16 03:44:45.599314-05:00,False,41,8500.0,Reached once. No appointment set.
-127,Debra Wilson,debra.wilson127@example.com,+1-555-004-7113,New,Website,2026-07-08 01:44:45.599314-05:00,,False,47,12000.0,Waiting in queue. Sales has not followed up.
-128,Paige Taylor,paige.taylor128@example.com,+1-555-758-6926,New,Facebook Ads,2026-08-09 21:44:45.599314-05:00,,False,71,22000.0,Waiting in queue. Sales has not followed up.
-129,Diana Bass,diana.bass129@example.com,+1-555-964-0537,New,Google Ads,2026-08-02 06:44:45.600598-05:00,,False,46,15000.0,Waiting in queue. Sales has not followed up.
-130,Sean Young,sean.young130@example.com,+1-555-515-8506,Lost,Facebook Ads,2026-07-19 05:44:45.600598-05:00,2026-08-07 05:44:45.600598-05:00,False,68,8500.0,Unresponsive or chose a competitor.
-131,Joshua Donaldson,joshua.donaldson131@example.com,+1-555-713-9005,New,Facebook Ads,2026-08-14 10:44:45.600598-05:00,,False,53,28000.0,Waiting in queue. Sales has not followed up.
-132,John Martinez,john.martinez132@example.com,+1-555-931-8393,Contacted,Google Ads,2026-07-26 02:44:45.600598-05:00,2026-08-03 02:44:45.600598-05:00,False,71,8500.0,Reached once. No appointment set.
-133,Lisa Hall,lisa.hall133@example.com,+1-555-290-4228,New,Google Ads,2026-08-06 14:44:45.600598-05:00,,False,58,22000.0,Waiting in queue. Sales has not followed up.
-134,John Thompson,john.thompson134@example.com,+1-555-020-5395,New,Website,2026-08-03 00:44:45.601558-05:00,,False,72,28000.0,Waiting in queue. Sales has not followed up.
-135,Alfred Baker,alfred.baker135@example.com,+1-555-268-1177,Contacted,Google Ads,2026-07-26 06:44:45.601558-05:00,2026-07-30 06:44:45.601558-05:00,False,73,28000.0,Reached once. No appointment set.
-136,Kimberly Palmer,kimberly.palmer136@example.com,+1-555-178-3908,Contacted,Google Ads,2026-08-15 07:44:45.601558-05:00,2026-08-18 14:44:45.601558-05:00,False,85,8500.0,Reached once. No appointment set.
-137,Kevin Schneider,kevin.schneider137@example.com,+1-555-007-6617,Converted,Facebook Ads,2026-07-14 04:44:45.601558-05:00,2026-07-15 04:44:45.601558-05:00,True,53,28000.0,Closed won after site assessment.
-138,Jennifer Wallace,jennifer.wallace138@example.com,+1-555-159-2124,New,Facebook Ads,2026-07-09 00:44:45.601558-05:00,,False,63,28000.0,Waiting in queue. Sales has not followed up.
-139,Claudia Richards,claudia.richards139@example.com,+1-555-569-8478,New,Website,2026-06-27 11:44:45.601558-05:00,,False,42,8500.0,Waiting in queue. Sales has not followed up.
-140,Catherine Garcia,catherine.garcia140@example.com,+1-555-183-6736,Contacted,Facebook Ads,2026-08-16 05:44:45.602649-05:00,2026-08-18 05:44:45.602649-05:00,False,88,8500.0,Reached once. No appointment set.
-141,Matthew Chavez,matthew.chavez141@example.com,+1-555-615-6545,New,Facebook Ads,2026-08-02 21:44:45.602649-05:00,,False,42,18000.0,Waiting in queue. Sales has not followed up.
-142,Stephanie Mcdaniel,stephanie.mcdaniel142@example.com,+1-555-711-1161,New,Facebook Ads,2026-07-20 03:44:45.602649-05:00,,False,94,18000.0,Waiting in queue. Sales has not followed up.
-143,Julie Watson,julie.watson143@example.com,+1-555-280-9885,New,Google Ads,2026-07-31 10:44:45.602649-05:00,,False,78,28000.0,Waiting in queue. Sales has not followed up.
-144,Elizabeth Jenkins,elizabeth.jenkins144@example.com,+1-555-604-9451,Contacted,Google Ads,2026-08-14 23:44:45.602649-05:00,2026-08-16 23:44:45.602649-05:00,False,77,15000.0,Reached once. No appointment set.
-145,Becky Lewis,becky.lewis145@example.com,+1-555-731-5851,Lost,Google Ads,2026-07-27 03:44:45.602649-05:00,2026-08-15 03:44:45.602649-05:00,False,52,18000.0,Unresponsive or chose a competitor.
-146,Kathryn Andrews,kathryn.andrews146@example.com,+1-555-689-9809,Contacted,Google Ads,2026-07-19 07:44:45.603649-05:00,2026-07-26 07:44:45.603649-05:00,False,71,8500.0,Reached once. No appointment set.
-147,Sarah Gallegos,sarah.gallegos147@example.com,+1-555-402-4455,New,Google Ads,2026-08-06 21:44:45.603649-05:00,,False,70,8500.0,Waiting in queue. Sales has not followed up.
-148,Adam Kane,adam.kane148@example.com,+1-555-961-2018,New,Referrals,2026-07-24 06:44:45.603649-05:00,,False,49,8500.0,Waiting in queue. Sales has not followed up.
-149,Jason Barnes,jason.barnes149@example.com,+1-555-525-4599,New,Google Ads,2026-07-19 00:44:45.603649-05:00,,False,36,28000.0,Waiting in queue. Sales has not followed up.
-150,Christopher Williams,christopher.williams150@example.com,+1-555-290-1476,Contacted,Referrals,2026-08-04 18:44:45.603649-05:00,2026-08-12 18:44:45.603649-05:00,True,27,8500.0,Reached once. No appointment set.
-151,Todd Ramos,todd.ramos151@example.com,+1-555-438-1561,Qualified,Referrals,2026-07-28 07:44:45.603649-05:00,2026-07-30 07:44:45.603649-05:00,True,41,22000.0,Interested in a roof assessment.
-152,Justin Gregory,justin.gregory152@example.com,+1-555-784-0369,Contacted,Website,2026-06-09 08:44:45.604649-05:00,2026-06-13 08:44:45.604649-05:00,False,52,12000.0,Reached once. No appointment set.
-153,Brian Harris,brian.harris153@example.com,+1-555-324-4510,Qualified,Website,2026-07-30 19:44:45.604649-05:00,2026-08-01 19:44:45.604649-05:00,False,25,15000.0,Interested in a roof assessment.
-154,Tyler Jordan,tyler.jordan154@example.com,+1-555-268-3885,Qualified,Referrals,2026-07-15 06:44:45.604649-05:00,2026-07-16 06:44:45.604649-05:00,True,47,8500.0,Interested in a roof assessment.
-155,Charles Hensley,charles.hensley155@example.com,+1-555-060-7159,Qualified,Google Ads,2026-08-07 07:44:45.604649-05:00,2026-08-09 07:44:45.604649-05:00,True,66,8500.0,Interested in a roof assessment.
-156,Ruben Sullivan,ruben.sullivan156@example.com,+1-555-641-6052,New,Referrals,2026-08-10 01:44:45.604649-05:00,,False,92,8500.0,Waiting in queue. Sales has not followed up.
-157,Laurie Montgomery,laurie.montgomery157@example.com,+1-555-516-1369,Contacted,Facebook Ads,2026-08-13 23:44:45.604649-05:00,2026-08-18 14:44:45.604649-05:00,False,82,15000.0,Reached once. No appointment set.
-158,Richard Miller,richard.miller158@example.com,+1-555-453-5218,Contacted,Facebook Ads,2026-07-12 11:44:45.605648-05:00,2026-07-15 11:44:45.605648-05:00,False,82,22000.0,Reached once. No appointment set.
-159,Cynthia Schmidt,cynthia.schmidt159@example.com,+1-555-355-2312,Contacted,Facebook Ads,2026-07-10 13:44:45.605648-05:00,2026-07-15 13:44:45.605648-05:00,False,91,15000.0,Reached once. No appointment set.
-160,Jonathan Thompson,jonathan.thompson160@example.com,+1-555-212-7799,Contacted,Website,2026-05-28 14:44:45.605648-05:00,2026-06-05 14:44:45.605648-05:00,False,32,18000.0,Reached once. No appointment set.
-161,Shane Glass,shane.glass161@example.com,+1-555-995-5271,New,Google Ads,2026-08-06 01:44:45.605648-05:00,,False,38,18000.0,Waiting in queue. Sales has not followed up.
-162,Taylor Welch,taylor.welch162@example.com,+1-555-490-5814,Lost,Facebook Ads,2026-07-04 00:44:45.605648-05:00,2026-07-19 00:44:45.605648-05:00,False,34,8500.0,Unresponsive or chose a competitor.
-163,Steven Johnson,steven.johnson163@example.com,+1-555-541-1998,New,Facebook Ads,2026-07-11 10:44:45.605648-05:00,,False,33,12000.0,Waiting in queue. Sales has not followed up.
-164,Patrick Carpenter,patrick.carpenter164@example.com,+1-555-079-3597,Contacted,Google Ads,2026-08-09 19:44:45.606648-05:00,2026-08-13 19:44:45.606648-05:00,False,95,28000.0,Reached once. No appointment set.
-165,Walter Rosario,walter.rosario165@example.com,+1-555-715-1820,New,Facebook Ads,2026-07-24 19:44:45.606648-05:00,,False,92,15000.0,Waiting in queue. Sales has not followed up.
-166,John Kim,john.kim166@example.com,+1-555-788-9255,Qualified,Google Ads,2026-08-03 22:44:45.606648-05:00,2026-08-04 22:44:45.606648-05:00,False,80,8500.0,Interested in a roof assessment.
-167,Samantha Hughes,samantha.hughes167@example.com,+1-555-590-5151,New,Website,2026-05-26 21:44:45.606648-05:00,,False,52,18000.0,Waiting in queue. Sales has not followed up.
-168,Angela Hughes,angela.hughes168@example.com,+1-555-492-5192,New,Referrals,2026-07-21 07:44:45.606648-05:00,,False,77,15000.0,Waiting in queue. Sales has not followed up.
-169,Sabrina Collins,sabrina.collins169@example.com,+1-555-629-1486,New,Google Ads,2026-07-23 00:44:45.607607-05:00,,False,76,18000.0,Waiting in queue. Sales has not followed up.
-170,Dawn Murphy,dawn.murphy170@example.com,+1-555-281-6850,New,Google Ads,2026-07-26 11:44:45.607607-05:00,,False,65,18000.0,Waiting in queue. Sales has not followed up.
-171,Michael White,michael.white171@example.com,+1-555-357-3322,New,Facebook Ads,2026-07-29 06:44:45.607607-05:00,,False,72,12000.0,Waiting in queue. Sales has not followed up.
-172,Chris Richard,chris.richard172@example.com,+1-555-188-8059,New,Referrals,2026-07-05 23:44:45.609156-05:00,,False,33,8500.0,Waiting in queue. Sales has not followed up.
-173,David Bennett,david.bennett173@example.com,+1-555-229-2706,New,Facebook Ads,2026-08-13 12:44:45.609156-05:00,,False,80,8500.0,Waiting in queue. Sales has not followed up.
-174,Michael Ball,michael.ball174@example.com,+1-555-794-7383,New,Google Ads,2026-07-26 03:44:45.609156-05:00,,False,41,22000.0,Waiting in queue. Sales has not followed up.
-175,Kyle Stokes,kyle.stokes175@example.com,+1-555-735-9774,New,Referrals,2026-08-14 20:44:45.609156-05:00,,False,67,28000.0,Waiting in queue. Sales has not followed up.
-176,Kimberly Shaw,kimberly.shaw176@example.com,+1-555-623-9240,Contacted,Referrals,2026-08-11 01:44:45.610209-05:00,2026-08-18 14:44:45.610209-05:00,False,70,28000.0,Reached once. No appointment set.
-177,Danielle Sawyer,danielle.sawyer177@example.com,+1-555-818-1412,Contacted,Google Ads,2026-08-05 13:44:45.610209-05:00,2026-08-09 13:44:45.610209-05:00,False,61,22000.0,Reached once. No appointment set.
-178,Joshua Whitehead,joshua.whitehead178@example.com,+1-555-261-3750,New,Website,2026-07-04 11:44:45.610209-05:00,,False,89,12000.0,Waiting in queue. Sales has not followed up.
-179,Robert Sanders,robert.sanders179@example.com,+1-555-536-1530,Contacted,Website,2026-07-29 23:44:45.610209-05:00,2026-08-02 23:44:45.610209-05:00,False,53,8500.0,Reached once. No appointment set.
-180,Lucas Garcia,lucas.garcia180@example.com,+1-555-522-0472,New,Facebook Ads,2026-07-14 03:44:45.610209-05:00,,False,39,15000.0,Waiting in queue. Sales has not followed up.
-181,Katherine Harrison,katherine.harrison181@example.com,+1-555-901-0432,New,Referrals,2026-07-13 07:44:45.610209-05:00,,False,79,22000.0,Waiting in queue. Sales has not followed up.
-182,Ana Acosta,ana.acosta182@example.com,+1-555-861-4341,Contacted,Google Ads,2026-07-24 19:44:45.611227-05:00,2026-07-31 19:44:45.611227-05:00,False,28,22000.0,Reached once. No appointment set.
-183,Brandon Barnes,brandon.barnes183@example.com,+1-555-971-1798,Contacted,Referrals,2026-06-26 06:44:45.611227-05:00,2026-06-30 06:44:45.611227-05:00,False,28,12000.0,Reached once. No appointment set.
-184,Allen Robertson,allen.robertson184@example.com,+1-555-324-6095,Contacted,Google Ads,2026-07-27 05:44:45.611227-05:00,2026-07-29 05:44:45.611227-05:00,False,68,15000.0,Reached once. No appointment set.
-185,John Butler,john.butler185@example.com,+1-555-185-1888,New,Facebook Ads,2026-08-07 10:44:45.611227-05:00,,False,76,8500.0,Waiting in queue. Sales has not followed up.
-186,Kristin Romero,kristin.romero186@example.com,+1-555-067-0654,New,Facebook Ads,2026-08-08 18:44:45.611227-05:00,,False,28,8500.0,Waiting in queue. Sales has not followed up.
-187,Julie Kelly,julie.kelly187@example.com,+1-555-153-1952,Qualified,Facebook Ads,2026-07-16 08:44:45.612323-05:00,2026-07-20 08:44:45.612323-05:00,True,73,18000.0,Interested in a roof assessment.
-188,Bradley Payne,bradley.payne188@example.com,+1-555-277-2217,New,Facebook Ads,2026-07-26 05:44:45.612323-05:00,,False,66,22000.0,Waiting in queue. Sales has not followed up.
-189,Benjamin Harris,benjamin.harris189@example.com,+1-555-305-4868,New,Referrals,2026-07-11 12:44:45.612323-05:00,,False,31,12000.0,Waiting in queue. Sales has not followed up.
-190,Thomas Johnson,thomas.johnson190@example.com,+1-555-345-0541,Contacted,Facebook Ads,2026-08-07 19:44:45.612323-05:00,2026-08-09 19:44:45.612323-05:00,False,31,28000.0,Reached once. No appointment set.
-191,Lauren Kim,lauren.kim191@example.com,+1-555-676-5277,New,Google Ads,2026-08-10 00:44:45.612323-05:00,,False,79,18000.0,Waiting in queue. Sales has not followed up.
-192,Michael Salinas,michael.salinas192@example.com,+1-555-416-1692,New,Google Ads,2026-07-30 00:44:45.612323-05:00,,False,78,15000.0,Waiting in queue. Sales has not followed up.
-193,Amy Morris,amy.morris193@example.com,+1-555-154-4796,Contacted,Google Ads,2026-08-11 22:44:45.613363-05:00,2026-08-16 22:44:45.613363-05:00,False,39,15000.0,Reached once. No appointment set.
-194,Garrett Wallace,garrett.wallace194@example.com,+1-555-705-9640,New,Facebook Ads,2026-08-11 05:44:45.613363-05:00,,False,87,22000.0,Waiting in queue. Sales has not followed up.
-195,Charles Walsh,charles.walsh195@example.com,+1-555-582-0297,New,Facebook Ads,2026-07-07 05:44:45.613363-05:00,,False,30,12000.0,Waiting in queue. Sales has not followed up.
-196,Austin Jones,austin.jones196@example.com,+1-555-556-9092,New,Referrals,2026-07-23 19:44:45.613363-05:00,,False,32,8500.0,Waiting in queue. Sales has not followed up.
-197,Erika Rush,erika.rush197@example.com,+1-555-571-9285,Contacted,Facebook Ads,2026-08-05 05:44:45.613363-05:00,2026-08-13 05:44:45.613363-05:00,False,52,12000.0,Reached once. No appointment set.
-198,Raymond Banks,raymond.banks198@example.com,+1-555-310-2786,New,Website,2026-07-17 05:44:45.614362-05:00,,False,66,8500.0,Waiting in queue. Sales has not followed up.
-199,Robin Wilson,robin.wilson199@example.com,+1-555-473-9473,Contacted,Facebook Ads,2026-08-17 23:44:45.614362-05:00,2026-08-18 14:44:45.614362-05:00,False,80,12000.0,Reached once. No appointment set.
-200,David Farrell,david.farrell200@example.com,+1-555-727-1551,Contacted,Google Ads,2026-08-05 21:44:45.614362-05:00,2026-08-11 21:44:45.614362-05:00,True,54,22000.0,Reached once. No appointment set.
-201,Andrea Roberts,andrea.roberts201@example.com,+1-555-422-5831,Contacted,Google Ads,2026-07-23 03:44:45.614362-05:00,2026-07-31 03:44:45.614362-05:00,False,34,18000.0,Reached once. No appointment set.
-202,Tracie Conner,tracie.conner202@example.com,+1-555-370-5895,New,Referrals,2026-07-02 13:44:45.614362-05:00,,False,80,8500.0,Waiting in queue. Sales has not followed up.
-203,Tanner Bird,tanner.bird203@example.com,+1-555-291-1467,Qualified,Referrals,2026-07-20 12:44:45.615365-05:00,2026-07-24 12:44:45.615365-05:00,False,65,22000.0,Interested in a roof assessment.
-204,Alicia Hammond,alicia.hammond204@example.com,+1-555-912-5177,Contacted,Google Ads,2026-07-26 18:44:45.615365-05:00,2026-07-28 18:44:45.615365-05:00,False,78,15000.0,Reached once. No appointment set.
-205,Erin Cooper,erin.cooper205@example.com,+1-555-892-2680,Converted,Website,2026-06-28 14:44:45.615365-05:00,2026-07-02 14:44:45.615365-05:00,True,66,12000.0,Closed won after site assessment.
-206,Marie Holmes,marie.holmes206@example.com,+1-555-422-5358,New,Google Ads,2026-07-23 03:44:45.615365-05:00,,False,36,18000.0,Waiting in queue. Sales has not followed up.
-207,Patty Singleton,patty.singleton207@example.com,+1-555-438-4249,Contacted,Google Ads,2026-07-22 11:44:45.615365-05:00,2026-07-28 11:44:45.615365-05:00,False,56,18000.0,Reached once. No appointment set.
-208,Amanda Shaw,amanda.shaw208@example.com,+1-555-299-2299,Contacted,Google Ads,2026-08-05 22:44:45.615365-05:00,2026-08-13 22:44:45.615365-05:00,False,35,18000.0,Reached once. No appointment set.
-209,Matthew Bradshaw,matthew.bradshaw209@example.com,+1-555-001-0943,New,Facebook Ads,2026-07-30 04:44:45.616362-05:00,,False,53,15000.0,Waiting in queue. Sales has not followed up.
-210,Katie Butler,katie.butler210@example.com,+1-555-078-4473,Contacted,Facebook Ads,2026-08-08 12:44:45.616362-05:00,2026-08-10 12:44:45.616362-05:00,False,90,28000.0,Reached once. No appointment set.
-211,Linda Cohen,linda.cohen211@example.com,+1-555-471-0276,New,Facebook Ads,2026-07-15 22:44:45.616362-05:00,,False,49,15000.0,Waiting in queue. Sales has not followed up.
-212,Todd Harris,todd.harris212@example.com,+1-555-925-5562,Contacted,Referrals,2026-07-26 18:44:45.616362-05:00,2026-07-28 18:44:45.616362-05:00,False,43,12000.0,Reached once. No appointment set.
-213,Kathleen Robertson,kathleen.robertson213@example.com,+1-555-153-7147,Contacted,Website,2026-07-31 06:44:45.616362-05:00,2026-08-06 06:44:45.616362-05:00,False,50,12000.0,Reached once. No appointment set.
-214,John Davis,john.davis214@example.com,+1-555-469-6325,Qualified,Facebook Ads,2026-08-08 18:44:45.617319-05:00,2026-08-12 18:44:45.617319-05:00,True,34,12000.0,Interested in a roof assessment.
-215,Sarah Griffith,sarah.griffith215@example.com,+1-555-327-8774,New,Referrals,2026-07-12 20:44:45.617319-05:00,,False,82,28000.0,Waiting in queue. Sales has not followed up.
-216,Tyler Davis,tyler.davis216@example.com,+1-555-687-3395,Contacted,Google Ads,2026-07-19 20:44:45.617319-05:00,2026-07-23 20:44:45.617319-05:00,False,66,28000.0,Reached once. No appointment set.
-217,Brandon Campbell,brandon.campbell217@example.com,+1-555-974-8016,Contacted,Google Ads,2026-08-14 00:44:45.617319-05:00,2026-08-18 14:44:45.617319-05:00,False,33,18000.0,Reached once. No appointment set.
-218,Dennis Baker,dennis.baker218@example.com,+1-555-565-0609,New,Facebook Ads,2026-07-09 05:44:45.617319-05:00,,False,60,22000.0,Waiting in queue. Sales has not followed up.
-219,Anna Cox,anna.cox219@example.com,+1-555-416-8784,New,Google Ads,2026-08-17 03:44:45.617319-05:00,,False,89,8500.0,Waiting in queue. Sales has not followed up.
-220,Marcia Hanson,marcia.hanson220@example.com,+1-555-912-1655,New,Google Ads,2026-08-09 00:44:45.618362-05:00,,False,82,8500.0,Waiting in queue. Sales has not followed up.
-221,Angela Diaz,angela.diaz221@example.com,+1-555-239-8680,Contacted,Website,2026-08-11 03:44:45.618362-05:00,2026-08-18 03:44:45.618362-05:00,False,61,8500.0,Reached once. No appointment set.
-222,Brandon Taylor,brandon.taylor222@example.com,+1-555-578-7298,Qualified,Google Ads,2026-07-22 12:44:45.618362-05:00,2026-07-26 12:44:45.618362-05:00,False,89,18000.0,Interested in a roof assessment.
-223,Donald Velazquez,donald.velazquez223@example.com,+1-555-526-9495,Contacted,Google Ads,2026-07-19 13:44:45.618362-05:00,2026-07-26 13:44:45.618362-05:00,False,82,22000.0,Reached once. No appointment set.
-224,William Hicks,william.hicks224@example.com,+1-555-794-7055,New,Referrals,2026-08-06 04:44:45.618362-05:00,,False,85,22000.0,Waiting in queue. Sales has not followed up.
-225,Emily Whitney,emily.whitney225@example.com,+1-555-940-9749,Qualified,Website,2026-07-30 13:44:45.619317-05:00,2026-08-02 13:44:45.619317-05:00,False,82,8500.0,Interested in a roof assessment.
-226,Becky Griffith,becky.griffith226@example.com,+1-555-972-8962,Contacted,Google Ads,2026-08-15 22:44:45.619317-05:00,2026-08-18 14:44:45.619317-05:00,False,47,8500.0,Reached once. No appointment set.
-227,Lorraine Allen,lorraine.allen227@example.com,+1-555-913-0756,New,Google Ads,2026-07-27 00:44:45.619317-05:00,,False,81,22000.0,Waiting in queue. Sales has not followed up.
-228,Edward Vaughn,edward.vaughn228@example.com,+1-555-689-7028,Contacted,Referrals,2026-07-15 19:44:45.620381-05:00,2026-07-19 19:44:45.620381-05:00,False,45,15000.0,Reached once. No appointment set.
-229,Jared Nguyen,jared.nguyen229@example.com,+1-555-786-5278,Qualified,Google Ads,2026-07-20 05:44:45.620381-05:00,2026-07-23 05:44:45.620381-05:00,False,74,18000.0,Interested in a roof assessment.
-230,Matthew Gomez,matthew.gomez230@example.com,+1-555-497-3348,Converted,Facebook Ads,2026-08-14 18:44:45.620381-05:00,2026-08-17 18:44:45.620381-05:00,True,67,8500.0,Closed won after site assessment.
-231,Kenneth David,kenneth.david231@example.com,+1-555-443-7575,Qualified,Facebook Ads,2026-08-11 21:44:45.621527-05:00,2026-08-14 21:44:45.621527-05:00,False,74,15000.0,Interested in a roof assessment.
-232,Ann Michael,ann.michael232@example.com,+1-555-441-9866,New,Facebook Ads,2026-07-06 19:44:45.621527-05:00,,False,44,15000.0,Waiting in queue. Sales has not followed up.
-233,Loretta Blevins,loretta.blevins233@example.com,+1-555-240-4157,New,Google Ads,2026-08-15 20:44:45.622002-05:00,,False,43,15000.0,Waiting in queue. Sales has not followed up.
-234,Diana Burgess,diana.burgess234@example.com,+1-555-338-4842,Contacted,Facebook Ads,2026-07-29 18:44:45.622002-05:00,2026-08-04 18:44:45.622002-05:00,False,75,12000.0,Reached once. No appointment set.
-235,Daniel Yang,daniel.yang235@example.com,+1-555-330-8330,Contacted,Referrals,2026-07-04 12:44:45.622435-05:00,2026-07-09 12:44:45.622435-05:00,False,64,22000.0,Reached once. No appointment set.
-236,Craig Rivera,craig.rivera236@example.com,+1-555-712-0826,Lost,Facebook Ads,2026-07-08 04:44:45.622435-05:00,2026-07-15 04:44:45.622435-05:00,False,41,28000.0,Unresponsive or chose a competitor.
-237,Denise Gilmore,denise.gilmore237@example.com,+1-555-773-4540,Converted,Facebook Ads,2026-07-08 01:44:45.622435-05:00,2026-07-09 01:44:45.622435-05:00,True,90,15000.0,Closed won after site assessment.
-238,Rebecca Davis,rebecca.davis238@example.com,+1-555-938-0262,Qualified,Google Ads,2026-08-07 05:44:45.622435-05:00,2026-08-10 05:44:45.622435-05:00,False,48,12000.0,Interested in a roof assessment.
-239,Sarah Johnson,sarah.johnson239@example.com,+1-555-672-4004,New,Facebook Ads,2026-07-18 08:44:45.622435-05:00,,False,53,12000.0,Waiting in queue. Sales has not followed up.
-240,Ashley Rodriguez,ashley.rodriguez240@example.com,+1-555-547-8872,New,Google Ads,2026-08-14 12:44:45.622435-05:00,,False,62,8500.0,Waiting in queue. Sales has not followed up.
-241,Melissa Mcdonald,melissa.mcdonald241@example.com,+1-555-315-2742,Contacted,Google Ads,2026-08-01 21:44:45.623436-05:00,2026-08-08 21:44:45.623436-05:00,False,92,8500.0,Reached once. No appointment set.
-242,Alexis Rogers,alexis.rogers242@example.com,+1-555-493-2966,New,Referrals,2026-07-27 19:44:45.623436-05:00,,False,41,22000.0,Waiting in queue. Sales has not followed up.
-243,Zachary Miller,zachary.miller243@example.com,+1-555-122-7530,New,Google Ads,2026-08-06 10:44:45.623436-05:00,,False,45,12000.0,Waiting in queue. Sales has not followed up.
-244,Jose Young,jose.young244@example.com,+1-555-454-9904,New,Facebook Ads,2026-07-04 19:44:45.623436-05:00,,False,46,28000.0,Waiting in queue. Sales has not followed up.
-245,Desiree Schwartz,desiree.schwartz245@example.com,+1-555-017-4268,Contacted,Google Ads,2026-08-04 13:44:45.623436-05:00,2026-08-11 13:44:45.623436-05:00,False,77,15000.0,Reached once. No appointment set.
-246,Sandra Barron,sandra.barron246@example.com,+1-555-414-5933,Converted,Referrals,2026-07-03 07:44:45.624433-05:00,2026-07-06 07:44:45.624433-05:00,True,81,22000.0,Closed won after site assessment.
-247,Susan Mendoza,susan.mendoza247@example.com,+1-555-795-6878,New,Google Ads,2026-07-25 00:44:45.624433-05:00,,False,54,22000.0,Waiting in queue. Sales has not followed up.
-248,Laurie Petersen,laurie.petersen248@example.com,+1-555-391-8785,New,Facebook Ads,2026-08-03 05:44:45.624433-05:00,,False,85,12000.0,Waiting in queue. Sales has not followed up.
-249,Christian Elliott,christian.elliott249@example.com,+1-555-088-3982,Contacted,Facebook Ads,2026-07-25 20:44:45.624433-05:00,2026-08-02 20:44:45.624433-05:00,False,81,18000.0,Reached once. No appointment set.
-250,Franklin Bond,franklin.bond250@example.com,+1-555-713-9718,New,Referrals,2026-07-31 02:44:45.624433-05:00,,False,89,22000.0,Waiting in queue. Sales has not followed up.
-251,Sean Brown,sean.brown251@example.com,+1-555-286-7908,Contacted,Google Ads,2026-08-05 09:44:45.624433-05:00,2026-08-08 09:44:45.624433-05:00,False,50,22000.0,Reached once. No appointment set.
-252,Steven Roman,steven.roman252@example.com,+1-555-064-0391,New,Google Ads,2026-07-22 06:44:45.625433-05:00,,False,31,28000.0,Waiting in queue. Sales has not followed up.
-253,Brandon Cooper,brandon.cooper253@example.com,+1-555-180-1704,Contacted,Google Ads,2026-08-03 03:44:45.625433-05:00,2026-08-10 03:44:45.625433-05:00,False,95,8500.0,Reached once. No appointment set.
-254,Robert Mack,robert.mack254@example.com,+1-555-656-7661,Qualified,Facebook Ads,2026-07-16 11:44:45.625433-05:00,2026-07-18 11:44:45.625433-05:00,True,61,8500.0,Interested in a roof assessment.
-255,Felicia Stanley,felicia.stanley255@example.com,+1-555-825-1286,Qualified,Facebook Ads,2026-07-17 10:44:45.625433-05:00,2026-07-19 10:44:45.625433-05:00,False,80,8500.0,Interested in a roof assessment.
-256,Allison Luna,allison.luna256@example.com,+1-555-300-4786,Qualified,Google Ads,2026-07-21 03:44:45.625433-05:00,2026-07-22 03:44:45.625433-05:00,True,28,18000.0,Interested in a roof assessment.
-257,Amanda Morrow,amanda.morrow257@example.com,+1-555-375-2431,New,Google Ads,2026-08-07 07:44:45.626433-05:00,,False,74,8500.0,Waiting in queue. Sales has not followed up.
-258,Antonio Keller,antonio.keller258@example.com,+1-555-903-3119,Contacted,Facebook Ads,2026-07-26 07:44:45.626433-05:00,2026-07-28 07:44:45.626433-05:00,False,28,15000.0,Reached once. No appointment set.
-259,Arthur Harper,arthur.harper259@example.com,+1-555-030-6738,Contacted,Google Ads,2026-07-22 18:44:45.626433-05:00,2026-07-25 18:44:45.626433-05:00,False,67,12000.0,Reached once. No appointment set.
-260,Jeff Shields,jeff.shields260@example.com,+1-555-028-4395,Contacted,Facebook Ads,2026-08-16 05:44:45.626433-05:00,2026-08-18 14:44:45.626433-05:00,False,85,28000.0,Reached once. No appointment set.
-261,Barbara Barton,barbara.barton261@example.com,+1-555-534-2836,Contacted,Google Ads,2026-08-13 23:44:45.626433-05:00,2026-08-15 23:44:45.626433-05:00,False,82,22000.0,Reached once. No appointment set.
-262,Kevin Brown,kevin.brown262@example.com,+1-555-926-8705,Contacted,Google Ads,2026-07-21 12:44:45.626433-05:00,2026-07-24 12:44:45.626433-05:00,False,27,15000.0,Reached once. No appointment set.
-263,Shelly Powers,shelly.powers263@example.com,+1-555-856-6246,New,Google Ads,2026-07-23 10:44:45.627390-05:00,,False,95,28000.0,Waiting in queue. Sales has not followed up.
-264,Ivan Medina,ivan.medina264@example.com,+1-555-334-2708,New,Referrals,2026-07-10 22:44:45.627390-05:00,,False,79,8500.0,Waiting in queue. Sales has not followed up.
-265,Robert Butler,robert.butler265@example.com,+1-555-826-3435,New,Facebook Ads,2026-07-31 07:44:45.627390-05:00,,False,63,8500.0,Waiting in queue. Sales has not followed up.
-266,Deborah Nielsen,deborah.nielsen266@example.com,+1-555-518-3046,Contacted,Referrals,2026-08-15 07:44:45.627390-05:00,2026-08-18 14:44:45.627390-05:00,False,78,28000.0,Reached once. No appointment set.
-267,Emily Morrison,emily.morrison267@example.com,+1-555-139-8373,New,Google Ads,2026-07-30 00:44:45.627390-05:00,,False,33,8500.0,Waiting in queue. Sales has not followed up.
-268,Molly Cook,molly.cook268@example.com,+1-555-033-1739,Converted,Google Ads,2026-07-22 23:44:45.627390-05:00,2026-07-24 23:44:45.627390-05:00,True,93,8500.0,Closed won after site assessment.
-269,Jane Sanders,jane.sanders269@example.com,+1-555-385-4678,New,Facebook Ads,2026-07-04 10:44:45.628390-05:00,,False,62,18000.0,Waiting in queue. Sales has not followed up.
-270,Deborah Parker,deborah.parker270@example.com,+1-555-587-7175,New,Google Ads,2026-08-17 19:44:45.628390-05:00,,False,70,12000.0,Waiting in queue. Sales has not followed up.
-271,Robin Wood,robin.wood271@example.com,+1-555-609-3204,New,Google Ads,2026-07-31 01:44:45.628390-05:00,,False,48,28000.0,Waiting in queue. Sales has not followed up.
-272,Angela Silva,angela.silva272@example.com,+1-555-642-3536,Converted,Google Ads,2026-07-28 12:44:45.628390-05:00,2026-07-29 12:44:45.628390-05:00,True,92,15000.0,Closed won after site assessment.
-273,Ashley Sanchez,ashley.sanchez273@example.com,+1-555-854-7772,New,Website,2026-06-11 21:44:45.628390-05:00,,False,89,22000.0,Waiting in queue. Sales has not followed up.
-274,Jessica Bell,jessica.bell274@example.com,+1-555-287-2808,Qualified,Facebook Ads,2026-07-14 14:44:45.628390-05:00,2026-07-15 14:44:45.628390-05:00,False,74,18000.0,Interested in a roof assessment.
-275,Arthur Bradford,arthur.bradford275@example.com,+1-555-006-2312,Contacted,Facebook Ads,2026-07-26 06:44:45.629437-05:00,2026-08-03 06:44:45.629437-05:00,True,27,15000.0,Reached once. No appointment set.
-276,Albert Wagner,albert.wagner276@example.com,+1-555-509-9770,Qualified,Google Ads,2026-08-16 03:44:45.629437-05:00,2026-08-17 03:44:45.629437-05:00,False,55,28000.0,Interested in a roof assessment.
-277,Adam Arnold,adam.arnold277@example.com,+1-555-008-4840,Lost,Google Ads,2026-07-26 04:44:45.629437-05:00,2026-08-11 04:44:45.629437-05:00,False,42,8500.0,Unresponsive or chose a competitor.
-278,Wayne Wolfe,wayne.wolfe278@example.com,+1-555-621-1823,Contacted,Website,2026-06-10 04:44:45.629987-05:00,2026-06-15 04:44:45.629987-05:00,False,47,28000.0,Reached once. No appointment set.
-279,James Fox,james.fox279@example.com,+1-555-546-1567,New,Facebook Ads,2026-07-04 23:44:45.629987-05:00,,False,48,12000.0,Waiting in queue. Sales has not followed up.
-280,Annette Branch,annette.branch280@example.com,+1-555-341-0166,New,Google Ads,2026-08-16 00:44:45.629987-05:00,,False,29,15000.0,Waiting in queue. Sales has not followed up.
-281,Nicholas Alvarez,nicholas.alvarez281@example.com,+1-555-021-7659,New,Facebook Ads,2026-08-06 13:44:45.629987-05:00,,False,50,8500.0,Waiting in queue. Sales has not followed up.
-282,Tiffany Dickson,tiffany.dickson282@example.com,+1-555-803-3974,New,Facebook Ads,2026-07-29 05:44:45.629987-05:00,,False,90,18000.0,Waiting in queue. Sales has not followed up.
-283,Brandon Jones,brandon.jones283@example.com,+1-555-489-0250,Contacted,Google Ads,2026-07-22 21:44:45.629987-05:00,2026-07-24 21:44:45.629987-05:00,False,85,15000.0,Reached once. No appointment set.
-284,Suzanne Matthews,suzanne.matthews284@example.com,+1-555-614-2939,Contacted,Google Ads,2026-07-24 18:44:45.631037-05:00,2026-07-28 18:44:45.631037-05:00,False,49,15000.0,Reached once. No appointment set.
-285,Mary Price,mary.price285@example.com,+1-555-856-2185,New,Facebook Ads,2026-08-14 18:44:45.631037-05:00,,False,67,15000.0,Waiting in queue. Sales has not followed up.
-286,Brian Kim,brian.kim286@example.com,+1-555-159-9965,Contacted,Google Ads,2026-08-15 03:44:45.631037-05:00,2026-08-18 14:44:45.631037-05:00,False,80,18000.0,Reached once. No appointment set.
-287,Anthony Nelson,anthony.nelson287@example.com,+1-555-773-5866,Contacted,Referrals,2026-07-21 02:44:45.631037-05:00,2026-07-26 02:44:45.631037-05:00,False,68,12000.0,Reached once. No appointment set.
-288,Jacob Willis,jacob.willis288@example.com,+1-555-619-4311,Qualified,Website,2026-05-21 23:44:45.631037-05:00,2026-05-24 23:44:45.631037-05:00,False,72,22000.0,Interested in a roof assessment.
-289,Joseph James,joseph.james289@example.com,+1-555-265-5110,Qualified,Google Ads,2026-07-26 01:44:45.631037-05:00,2026-07-31 01:44:45.631037-05:00,False,35,18000.0,Interested in a roof assessment.
-290,Sherry Wallace,sherry.wallace290@example.com,+1-555-412-1267,New,Referrals,2026-08-06 21:44:45.632022-05:00,,False,62,15000.0,Waiting in queue. Sales has not followed up.
-291,Angela Hunt,angela.hunt291@example.com,+1-555-101-5819,Converted,Google Ads,2026-08-15 12:44:45.632022-05:00,2026-08-18 12:44:45.632022-05:00,True,66,28000.0,Closed won after site assessment.
-292,Carly Nguyen,carly.nguyen292@example.com,+1-555-604-6618,Converted,Google Ads,2026-08-09 00:44:45.632022-05:00,2026-08-13 00:44:45.632022-05:00,True,79,12000.0,Closed won after site assessment.
-293,Rebecca Spence,rebecca.spence293@example.com,+1-555-982-6224,New,Google Ads,2026-08-07 00:44:45.632022-05:00,,False,30,28000.0,Waiting in queue. Sales has not followed up.
-294,Kevin Snyder,kevin.snyder294@example.com,+1-555-126-4647,New,Website,2026-07-03 19:44:45.632022-05:00,,False,80,15000.0,Waiting in queue. Sales has not followed up.
-295,Kirsten Ward,kirsten.ward295@example.com,+1-555-379-9371,New,Referrals,2026-07-09 13:44:45.633038-05:00,,False,34,28000.0,Waiting in queue. Sales has not followed up.
-296,Derek Smith,derek.smith296@example.com,+1-555-659-6575,New,Facebook Ads,2026-07-09 02:44:45.633038-05:00,,False,71,22000.0,Waiting in queue. Sales has not followed up.
-297,Ryan Colon,ryan.colon297@example.com,+1-555-924-5937,New,Referrals,2026-06-28 09:44:45.633038-05:00,,False,28,12000.0,Waiting in queue. Sales has not followed up.
-298,Leon Oconnell,leon.oconnell298@example.com,+1-555-547-9356,Qualified,Facebook Ads,2026-07-11 00:44:45.633038-05:00,2026-07-12 00:44:45.633038-05:00,True,29,12000.0,Interested in a roof assessment.
-299,Juan Hartman,juan.hartman299@example.com,+1-555-519-3982,Contacted,Google Ads,2026-07-29 03:44:45.633038-05:00,2026-08-04 03:44:45.633038-05:00,False,71,18000.0,Reached once. No appointment set.
-300,Erin Pierce,erin.pierce300@example.com,+1-555-737-4167,New,Google Ads,2026-08-16 19:44:45.633038-05:00,,False,44,28000.0,Waiting in queue. Sales has not followed up.
-301,Donald Turner,donald.turner301@example.com,+1-555-426-6179,Qualified,Google Ads,2026-08-04 03:44:45.634039-05:00,2026-08-05 03:44:45.634039-05:00,False,72,18000.0,Interested in a roof assessment.
-302,Timothy Morales,timothy.morales302@example.com,+1-555-868-0589,New,Facebook Ads,2026-07-16 03:44:45.634039-05:00,,False,75,15000.0,Waiting in queue. Sales has not followed up.
-303,Danielle Miller,danielle.miller303@example.com,+1-555-352-9096,Contacted,Google Ads,2026-07-29 06:44:45.634039-05:00,2026-07-31 06:44:45.634039-05:00,False,56,8500.0,Reached once. No appointment set.
-304,Tammy Rivera,tammy.rivera304@example.com,+1-555-610-1438,New,Google Ads,2026-07-26 09:44:45.634039-05:00,,False,88,22000.0,Waiting in queue. Sales has not followed up.
-305,Julie Grant,julie.grant305@example.com,+1-555-937-5679,Contacted,Google Ads,2026-08-05 21:44:45.634039-05:00,2026-08-13 21:44:45.634039-05:00,False,40,15000.0,Reached once. No appointment set.
-306,Hannah Hernandez,hannah.hernandez306@example.com,+1-555-071-4611,Contacted,Facebook Ads,2026-08-02 00:44:45.634039-05:00,2026-08-06 00:44:45.634039-05:00,False,52,22000.0,Reached once. No appointment set.
-307,Marie Cross,marie.cross307@example.com,+1-555-545-7387,New,Google Ads,2026-07-26 23:44:45.635041-05:00,,False,50,8500.0,Waiting in queue. Sales has not followed up.
-308,Michael Davis,michael.davis308@example.com,+1-555-751-4010,New,Google Ads,2026-08-14 12:44:45.635041-05:00,,False,82,12000.0,Waiting in queue. Sales has not followed up.
-309,Melinda Wong,melinda.wong309@example.com,+1-555-238-2825,New,Google Ads,2026-07-21 00:44:45.635041-05:00,,False,36,28000.0,Waiting in queue. Sales has not followed up.
-310,Anita Mullen,anita.mullen310@example.com,+1-555-362-2660,Contacted,Referrals,2026-06-25 04:44:45.635041-05:00,2026-06-27 04:44:45.635041-05:00,False,69,28000.0,Reached once. No appointment set.
-311,Jo Ware,jo.ware311@example.com,+1-555-796-6033,New,Referrals,2026-07-13 21:44:45.635041-05:00,,False,62,15000.0,Waiting in queue. Sales has not followed up.
-312,Joshua Padilla,joshua.padilla312@example.com,+1-555-191-8255,Contacted,Website,2026-07-28 18:44:45.635041-05:00,2026-08-03 18:44:45.635041-05:00,False,47,15000.0,Reached once. No appointment set.
-313,James Wilson,james.wilson313@example.com,+1-555-785-9696,Converted,Google Ads,2026-08-11 11:44:45.636045-05:00,2026-08-13 11:44:45.636045-05:00,True,50,12000.0,Closed won after site assessment.
-314,Brenda Bailey,brenda.bailey314@example.com,+1-555-792-4991,Lost,Facebook Ads,2026-07-18 14:44:45.636045-05:00,2026-08-03 14:44:45.636045-05:00,False,71,22000.0,Unresponsive or chose a competitor.
-315,Emily Edwards,emily.edwards315@example.com,+1-555-341-2528,New,Google Ads,2026-08-03 21:44:45.636045-05:00,,False,41,22000.0,Waiting in queue. Sales has not followed up.
-316,Paul Carlson,paul.carlson316@example.com,+1-555-966-2782,New,Referrals,2026-06-23 12:44:45.636045-05:00,,False,33,15000.0,Waiting in queue. Sales has not followed up.
-317,Angela Burns,angela.burns317@example.com,+1-555-225-7905,New,Google Ads,2026-08-05 23:44:45.636045-05:00,,False,92,18000.0,Waiting in queue. Sales has not followed up.
-318,Stephanie Washington,stephanie.washington318@example.com,+1-555-368-8767,Converted,Google Ads,2026-07-25 01:44:45.637037-05:00,2026-07-28 01:44:45.637037-05:00,True,34,12000.0,Closed won after site assessment.
-319,Robert Larsen,robert.larsen319@example.com,+1-555-721-9034,New,Google Ads,2026-07-29 12:44:45.637037-05:00,,False,82,18000.0,Waiting in queue. Sales has not followed up.
-320,Antonio Walker,antonio.walker320@example.com,+1-555-427-9788,Converted,Website,2026-05-22 22:44:45.637037-05:00,2026-05-24 22:44:45.637037-05:00,True,69,12000.0,Closed won after site assessment.
-321,Daniel Wilson,daniel.wilson321@example.com,+1-555-858-0783,New,Google Ads,2026-07-25 10:44:45.637037-05:00,,False,80,22000.0,Waiting in queue. Sales has not followed up.
-322,Veronica Garcia,veronica.garcia322@example.com,+1-555-340-7451,New,Google Ads,2026-07-20 13:44:45.637037-05:00,,False,40,22000.0,Waiting in queue. Sales has not followed up.
-323,Scott Mcknight,scott.mcknight323@example.com,+1-555-339-5962,New,Website,2026-07-30 05:44:45.637037-05:00,,False,46,12000.0,Waiting in queue. Sales has not followed up.
-324,Christina Glover,christina.glover324@example.com,+1-555-309-5849,Qualified,Google Ads,2026-08-08 07:44:45.638037-05:00,2026-08-11 07:44:45.638037-05:00,False,69,22000.0,Interested in a roof assessment.
-325,Amber Morris,amber.morris325@example.com,+1-555-449-4812,Contacted,Google Ads,2026-08-10 08:44:45.638037-05:00,2026-08-13 08:44:45.638037-05:00,True,95,15000.0,Reached once. No appointment set.
-326,Sydney Floyd,sydney.floyd326@example.com,+1-555-042-2325,New,Facebook Ads,2026-07-09 05:44:45.638037-05:00,,False,93,8500.0,Waiting in queue. Sales has not followed up.
-327,Maria Juarez,maria.juarez327@example.com,+1-555-672-9466,Contacted,Referrals,2026-07-16 18:44:45.638037-05:00,2026-07-22 18:44:45.638037-05:00,False,46,22000.0,Reached once. No appointment set.
-328,Shannon Schultz,shannon.schultz328@example.com,+1-555-168-4577,Lost,Website,2026-07-30 09:44:45.638037-05:00,2026-08-05 09:44:45.638037-05:00,False,68,22000.0,Unresponsive or chose a competitor.
-329,Mark Smith,mark.smith329@example.com,+1-555-175-1863,New,Referrals,2026-06-27 14:44:45.638037-05:00,,False,35,8500.0,Waiting in queue. Sales has not followed up.
-330,Tammy Summers,tammy.summers330@example.com,+1-555-745-4589,Qualified,Website,2026-05-27 20:44:45.639037-05:00,2026-05-29 20:44:45.639037-05:00,False,58,28000.0,Interested in a roof assessment.
-331,David Phelps,david.phelps331@example.com,+1-555-500-1701,New,Facebook Ads,2026-07-22 19:44:45.639037-05:00,,False,28,18000.0,Waiting in queue. Sales has not followed up.
-332,Sarah Moore,sarah.moore332@example.com,+1-555-706-3242,Qualified,Referrals,2026-06-22 18:44:45.639037-05:00,2026-06-25 18:44:45.639037-05:00,True,94,15000.0,Interested in a roof assessment.
-333,Nancy Mcdowell,nancy.mcdowell333@example.com,+1-555-154-1520,Contacted,Facebook Ads,2026-07-06 02:44:45.639037-05:00,2026-07-08 02:44:45.639037-05:00,False,63,18000.0,Reached once. No appointment set.
-334,Randy Torres,randy.torres334@example.com,+1-555-361-1037,New,Google Ads,2026-07-27 13:44:45.639037-05:00,,False,45,18000.0,Waiting in queue. Sales has not followed up.
-335,Christian Wheeler,christian.wheeler335@example.com,+1-555-870-0516,New,Google Ads,2026-08-04 23:44:45.639037-05:00,,False,84,12000.0,Waiting in queue. Sales has not followed up.
-336,Heather Woods,heather.woods336@example.com,+1-555-361-1155,New,Facebook Ads,2026-07-27 19:44:45.640238-05:00,,False,43,15000.0,Waiting in queue. Sales has not followed up.
-337,Nicole Taylor,nicole.taylor337@example.com,+1-555-221-8909,New,Google Ads,2026-07-22 04:44:45.640238-05:00,,False,69,18000.0,Waiting in queue. Sales has not followed up.
-338,Debra Alexander,debra.alexander338@example.com,+1-555-326-9731,New,Google Ads,2026-08-14 03:44:45.640238-05:00,,False,90,22000.0,Waiting in queue. Sales has not followed up.
-339,Peggy Taylor,peggy.taylor339@example.com,+1-555-196-5652,Contacted,Facebook Ads,2026-08-12 04:44:45.640238-05:00,2026-08-14 04:44:45.640238-05:00,False,55,18000.0,Reached once. No appointment set.
-340,John Newman,john.newman340@example.com,+1-555-389-9940,Qualified,Google Ads,2026-08-10 00:44:45.640238-05:00,2026-08-11 00:44:45.640238-05:00,True,56,12000.0,Interested in a roof assessment.
-341,Melanie Barrett,melanie.barrett341@example.com,+1-555-438-9836,New,Google Ads,2026-07-19 02:44:45.640238-05:00,,False,78,12000.0,Waiting in queue. Sales has not followed up.
-342,Kenneth Brown,kenneth.brown342@example.com,+1-555-376-1379,Contacted,Referrals,2026-06-24 09:44:45.641215-05:00,2026-07-01 09:44:45.641215-05:00,False,66,22000.0,Reached once. No appointment set.
-343,Chad Oneal,chad.oneal343@example.com,+1-555-055-2696,New,Google Ads,2026-08-08 08:44:45.641215-05:00,,False,45,18000.0,Waiting in queue. Sales has not followed up.
-344,Michael Vega,michael.vega344@example.com,+1-555-710-9104,New,Referrals,2026-07-17 00:44:45.641215-05:00,,False,88,15000.0,Waiting in queue. Sales has not followed up.
-345,Jason Livingston,jason.livingston345@example.com,+1-555-684-8666,New,Google Ads,2026-08-03 14:44:45.641215-05:00,,False,36,18000.0,Waiting in queue. Sales has not followed up.
-346,Christopher Herrera,christopher.herrera346@example.com,+1-555-924-1418,New,Google Ads,2026-08-02 00:44:45.641215-05:00,,False,55,12000.0,Waiting in queue. Sales has not followed up.
-347,Samantha Mccann,samantha.mccann347@example.com,+1-555-285-6914,New,Referrals,2026-07-12 03:44:45.641215-05:00,,False,31,8500.0,Waiting in queue. Sales has not followed up.
-348,Holly Blair,holly.blair348@example.com,+1-555-303-1617,New,Website,2026-07-12 23:44:45.642289-05:00,,False,85,15000.0,Waiting in queue. Sales has not followed up.
-349,Cheryl Brown,cheryl.brown349@example.com,+1-555-210-2027,New,Facebook Ads,2026-07-15 14:44:45.642289-05:00,,False,38,18000.0,Waiting in queue. Sales has not followed up.
-350,Stephanie Mills,stephanie.mills350@example.com,+1-555-425-2410,Converted,Google Ads,2026-08-14 06:44:45.642289-05:00,2026-08-17 06:44:45.642289-05:00,True,71,18000.0,Closed won after site assessment.
+1,Danielle Johnson,danielle.johnson1@example.com,+1-555-433-2181,New,Google Ads,2026-07-28 12:04:26.250887-05:00,,False,60,18000.0,Waiting in queue. Sales has not followed up.
+2,Brittany Johnson,brittany.johnson2@example.com,+1-555-133-8908,Contacted,Google Ads,2026-08-13 22:04:26.250887-05:00,2026-08-20 22:04:26.250887-05:00,False,85,8500.0,Reached once. No appointment set.
+3,James Santos,james.santos3@example.com,+1-555-863-7940,Contacted,Referrals,2026-07-18 23:04:26.251888-05:00,2026-07-25 23:04:26.251888-05:00,False,69,12000.0,Reached once. No appointment set.
+4,Katherine Moore,katherine.moore4@example.com,+1-555-654-2351,New,Google Ads,2026-08-19 04:04:26.251888-05:00,,False,30,8500.0,Waiting in queue. Sales has not followed up.
+5,Christopher Davis,christopher.davis5@example.com,+1-555-594-0781,New,Google Ads,2026-07-22 17:04:26.251888-05:00,,False,50,8500.0,Waiting in queue. Sales has not followed up.
+6,Teresa Gray,teresa.gray6@example.com,+1-555-849-5931,Contacted,Facebook Ads,2026-07-13 20:04:26.251888-05:00,2026-07-18 20:04:26.251888-05:00,False,55,12000.0,Reached once. No appointment set.
+7,Brandon Perez,brandon.perez7@example.com,+1-555-413-1647,Lost,Referrals,2026-07-10 21:04:26.251888-05:00,2026-07-23 21:04:26.251888-05:00,False,52,18000.0,Unresponsive or chose a competitor.
+8,Cynthia Diaz,cynthia.diaz8@example.com,+1-555-553-4192,Contacted,Google Ads,2026-07-28 13:04:26.252883-05:00,2026-08-03 13:04:26.252883-05:00,False,46,22000.0,Reached once. No appointment set.
+9,Amanda Sanchez,amanda.sanchez9@example.com,+1-555-764-8350,Qualified,Website,2026-08-07 19:04:26.252883-05:00,2026-08-12 19:04:26.252883-05:00,True,64,8500.0,Interested in a roof assessment.
+10,Jeremy Johnson,jeremy.johnson10@example.com,+1-555-564-1395,New,Referrals,2026-08-02 06:04:26.252883-05:00,,False,73,18000.0,Waiting in queue. Sales has not followed up.
+11,Jason Porter,jason.porter11@example.com,+1-555-724-2388,New,Referrals,2026-06-22 18:04:26.252883-05:00,,False,34,22000.0,Waiting in queue. Sales has not followed up.
+12,Jose Richards,jose.richards12@example.com,+1-555-965-3287,New,Google Ads,2026-07-30 04:04:26.252883-05:00,,False,56,8500.0,Waiting in queue. Sales has not followed up.
+13,Christopher Williams,christopher.williams13@example.com,+1-555-122-6916,Qualified,Facebook Ads,2026-07-08 15:04:26.253883-05:00,2026-07-09 15:04:26.253883-05:00,True,40,22000.0,Interested in a roof assessment.
+14,Patrick Ferrell,patrick.ferrell14@example.com,+1-555-848-0184,New,Referrals,2026-07-25 13:04:26.253883-05:00,,False,33,22000.0,Waiting in queue. Sales has not followed up.
+15,Kayla Peterson,kayla.peterson15@example.com,+1-555-462-7048,Qualified,Referrals,2026-07-11 14:04:26.253883-05:00,2026-07-15 14:04:26.253883-05:00,True,26,18000.0,Interested in a roof assessment.
+16,Kathleen Romero,kathleen.romero16@example.com,+1-555-148-9325,New,Website,2026-07-06 04:04:26.253883-05:00,,False,83,28000.0,Waiting in queue. Sales has not followed up.
+17,Kathryn Ryan,kathryn.ryan17@example.com,+1-555-809-5701,New,Google Ads,2026-08-17 11:04:26.253883-05:00,,False,47,28000.0,Waiting in queue. Sales has not followed up.
+18,Sarah Koch,sarah.koch18@example.com,+1-555-430-3911,New,Facebook Ads,2026-07-19 04:04:26.254884-05:00,,False,59,22000.0,Waiting in queue. Sales has not followed up.
+19,Jessica Cabrera,jessica.cabrera19@example.com,+1-555-822-7824,Contacted,Google Ads,2026-07-27 07:04:26.254884-05:00,2026-08-01 07:04:26.254884-05:00,False,86,18000.0,Reached once. No appointment set.
+20,Allison Obrien,allison.obrien20@example.com,+1-555-383-4657,New,Google Ads,2026-07-26 06:04:26.254884-05:00,,False,59,15000.0,Waiting in queue. Sales has not followed up.
+21,Rachel Hayes,rachel.hayes21@example.com,+1-555-331-5098,New,Facebook Ads,2026-08-06 22:04:26.254884-05:00,,False,60,18000.0,Waiting in queue. Sales has not followed up.
+22,Jerry Robinson,jerry.robinson22@example.com,+1-555-103-1051,Contacted,Website,2026-07-21 10:04:26.255886-05:00,2026-07-23 10:04:26.255886-05:00,False,73,15000.0,Reached once. No appointment set.
+23,Willie Ramirez,willie.ramirez23@example.com,+1-555-738-2997,New,Google Ads,2026-08-06 14:04:26.255886-05:00,,False,48,18000.0,Waiting in queue. Sales has not followed up.
+24,John Kennedy,john.kennedy24@example.com,+1-555-631-1656,Qualified,Google Ads,2026-08-15 13:04:26.255886-05:00,2026-08-18 13:04:26.255886-05:00,False,58,15000.0,Interested in a roof assessment.
+25,Robert Shields,robert.shields25@example.com,+1-555-010-6513,New,Google Ads,2026-07-30 16:04:26.256885-05:00,,False,26,22000.0,Waiting in queue. Sales has not followed up.
+26,James Herrera,james.herrera26@example.com,+1-555-262-4731,New,Google Ads,2026-07-22 18:04:26.256885-05:00,,False,35,12000.0,Waiting in queue. Sales has not followed up.
+27,Scott Callahan,scott.callahan27@example.com,+1-555-810-8013,Converted,Facebook Ads,2026-07-26 09:04:26.256885-05:00,2026-07-30 09:04:26.256885-05:00,True,55,28000.0,Closed won after site assessment.
+28,Gabriel Tucker,gabriel.tucker28@example.com,+1-555-360-2606,New,Google Ads,2026-08-01 09:04:26.256885-05:00,,False,82,8500.0,Waiting in queue. Sales has not followed up.
+29,Joseph Bowers,joseph.bowers29@example.com,+1-555-746-8723,Contacted,Referrals,2026-08-16 15:04:26.257886-05:00,2026-08-22 00:04:26.257886-05:00,False,53,18000.0,Reached once. No appointment set.
+30,Kenneth Novak,kenneth.novak30@example.com,+1-555-980-5009,New,Referrals,2026-08-06 15:04:26.257886-05:00,,False,72,18000.0,Waiting in queue. Sales has not followed up.
+31,Thomas Calhoun,thomas.calhoun31@example.com,+1-555-820-8121,Converted,Facebook Ads,2026-07-17 08:04:26.257886-05:00,2026-07-20 08:04:26.257886-05:00,True,69,18000.0,Closed won after site assessment.
+32,Brooke Leonard,brooke.leonard32@example.com,+1-555-361-9399,Contacted,Google Ads,2026-08-10 10:04:26.257886-05:00,2026-08-14 10:04:26.257886-05:00,False,59,15000.0,Reached once. No appointment set.
+33,Bernard Miller,bernard.miller33@example.com,+1-555-998-5435,New,Google Ads,2026-08-14 21:04:26.258886-05:00,,False,49,15000.0,Waiting in queue. Sales has not followed up.
+34,John Foster,john.foster34@example.com,+1-555-475-1079,New,Website,2026-08-06 07:04:26.258886-05:00,,False,48,12000.0,Waiting in queue. Sales has not followed up.
+35,Yolanda Ferrell,yolanda.ferrell35@example.com,+1-555-183-8425,Contacted,Google Ads,2026-08-15 09:04:26.258886-05:00,2026-08-21 09:04:26.258886-05:00,False,60,28000.0,Reached once. No appointment set.
+36,Nicole Suarez,nicole.suarez36@example.com,+1-555-542-7849,Contacted,Facebook Ads,2026-07-19 05:04:26.258886-05:00,2026-07-27 05:04:26.258886-05:00,False,61,8500.0,Reached once. No appointment set.
+37,Tonya Roman,tonya.roman37@example.com,+1-555-808-4124,New,Google Ads,2026-08-15 15:04:26.259884-05:00,,False,54,15000.0,Waiting in queue. Sales has not followed up.
+38,Darrell Rodriguez,darrell.rodriguez38@example.com,+1-555-824-4935,Qualified,Referrals,2026-08-10 15:04:26.259884-05:00,2026-08-15 15:04:26.259884-05:00,True,26,28000.0,Interested in a roof assessment.
+39,James Walters,james.walters39@example.com,+1-555-487-4016,Qualified,Facebook Ads,2026-08-19 23:04:26.260887-05:00,2026-08-21 23:04:26.260887-05:00,False,95,15000.0,Interested in a roof assessment.
+40,Maria Williams,maria.williams40@example.com,+1-555-524-2786,Contacted,Website,2026-06-20 21:04:26.260887-05:00,2026-06-24 21:04:26.260887-05:00,False,26,22000.0,Reached once. No appointment set.
+41,Ann Rodriguez,ann.rodriguez41@example.com,+1-555-280-5982,New,Facebook Ads,2026-07-22 09:04:26.261890-05:00,,False,81,15000.0,Waiting in queue. Sales has not followed up.
+42,Russell Williams,russell.williams42@example.com,+1-555-505-3315,Contacted,Facebook Ads,2026-08-10 23:04:26.261890-05:00,2026-08-12 23:04:26.261890-05:00,False,57,18000.0,Reached once. No appointment set.
+43,Kimberly Henson,kimberly.henson43@example.com,+1-555-692-3226,New,Google Ads,2026-07-26 22:04:26.261890-05:00,,False,76,18000.0,Waiting in queue. Sales has not followed up.
+44,Angel Doyle,angel.doyle44@example.com,+1-555-563-4216,New,Google Ads,2026-08-19 06:04:26.261890-05:00,,False,31,12000.0,Waiting in queue. Sales has not followed up.
+45,Monica Garrison,monica.garrison45@example.com,+1-555-337-5433,Converted,Google Ads,2026-08-17 06:04:26.261890-05:00,2026-08-19 06:04:26.261890-05:00,True,63,8500.0,Closed won after site assessment.
+46,Andrew Lee,andrew.lee46@example.com,+1-555-541-4586,New,Website,2026-08-06 07:04:26.263400-05:00,,False,78,22000.0,Waiting in queue. Sales has not followed up.
+47,Erin Anthony,erin.anthony47@example.com,+1-555-501-4294,New,Facebook Ads,2026-07-14 05:04:26.263400-05:00,,False,53,22000.0,Waiting in queue. Sales has not followed up.
+48,Benjamin Carlson,benjamin.carlson48@example.com,+1-555-556-9816,Contacted,Referrals,2026-07-28 10:04:26.263400-05:00,2026-08-05 10:04:26.263400-05:00,False,81,15000.0,Reached once. No appointment set.
+49,Rachel Lee,rachel.lee49@example.com,+1-555-060-8835,Contacted,Facebook Ads,2026-07-15 11:04:26.263400-05:00,2026-07-21 11:04:26.263400-05:00,False,64,22000.0,Reached once. No appointment set.
+50,Ryan Rush,ryan.rush50@example.com,+1-555-595-1484,Converted,Google Ads,2026-08-20 05:04:26.263400-05:00,2026-08-22 00:04:26.263400-05:00,True,37,12000.0,Closed won after site assessment.
+51,Elizabeth Nguyen,elizabeth.nguyen51@example.com,+1-555-482-3662,New,Facebook Ads,2026-08-05 22:04:26.264409-05:00,,False,45,12000.0,Waiting in queue. Sales has not followed up.
+52,Christina Turner,christina.turner52@example.com,+1-555-804-4369,Contacted,Google Ads,2026-08-16 07:04:26.264409-05:00,2026-08-18 07:04:26.264409-05:00,False,34,12000.0,Reached once. No appointment set.
+53,Catherine Morris,catherine.morris53@example.com,+1-555-773-8721,New,Facebook Ads,2026-07-26 10:04:26.264409-05:00,,False,85,15000.0,Waiting in queue. Sales has not followed up.
+54,Justin Beck,justin.beck54@example.com,+1-555-951-3433,New,Facebook Ads,2026-08-19 17:04:26.264409-05:00,,False,61,28000.0,Waiting in queue. Sales has not followed up.
+55,Dylan Williams,dylan.williams55@example.com,+1-555-791-7693,New,Google Ads,2026-08-12 10:04:26.265416-05:00,,False,34,28000.0,Waiting in queue. Sales has not followed up.
+56,Jennifer Cruz,jennifer.cruz56@example.com,+1-555-632-0163,Lost,Google Ads,2026-08-14 16:04:26.265416-05:00,2026-08-22 00:04:26.265416-05:00,False,50,18000.0,Unresponsive or chose a competitor.
+57,Gregory Rubio,gregory.rubio57@example.com,+1-555-870-8317,New,Google Ads,2026-08-04 17:04:26.265416-05:00,,False,44,15000.0,Waiting in queue. Sales has not followed up.
+58,Dennis Marshall,dennis.marshall58@example.com,+1-555-889-5798,New,Google Ads,2026-07-26 20:04:26.265416-05:00,,False,34,8500.0,Waiting in queue. Sales has not followed up.
+59,Ronald Meadows,ronald.meadows59@example.com,+1-555-727-7434,Converted,Facebook Ads,2026-08-11 15:04:26.265416-05:00,2026-08-12 15:04:26.265416-05:00,True,61,18000.0,Closed won after site assessment.
+60,Katie Boyd,katie.boyd60@example.com,+1-555-347-1434,Contacted,Facebook Ads,2026-07-23 15:04:26.265416-05:00,2026-07-29 15:04:26.265416-05:00,False,76,15000.0,Reached once. No appointment set.
+61,Matthew Orozco,matthew.orozco61@example.com,+1-555-122-3623,Contacted,Google Ads,2026-08-04 09:04:26.266408-05:00,2026-08-10 09:04:26.266408-05:00,False,81,8500.0,Reached once. No appointment set.
+62,Caleb Russell,caleb.russell62@example.com,+1-555-876-0366,Qualified,Referrals,2026-08-19 11:04:26.266408-05:00,2026-08-22 00:04:26.266408-05:00,True,66,22000.0,Interested in a roof assessment.
+63,Rebecca Silva,rebecca.silva63@example.com,+1-555-096-7054,New,Referrals,2026-08-07 06:04:26.266408-05:00,,False,27,28000.0,Waiting in queue. Sales has not followed up.
+64,Karen Castaneda,karen.castaneda64@example.com,+1-555-688-9373,Qualified,Referrals,2026-06-30 16:04:26.267410-05:00,2026-07-04 16:04:26.267410-05:00,True,30,12000.0,Interested in a roof assessment.
+65,Joshua Tucker,joshua.tucker65@example.com,+1-555-656-2729,Qualified,Google Ads,2026-08-07 16:04:26.267410-05:00,2026-08-11 16:04:26.267410-05:00,False,48,22000.0,Interested in a roof assessment.
+66,Amanda Meadows,amanda.meadows66@example.com,+1-555-990-1627,New,Facebook Ads,2026-07-21 22:04:26.267410-05:00,,False,85,15000.0,Waiting in queue. Sales has not followed up.
+67,Hunter Green,hunter.green67@example.com,+1-555-537-5564,New,Referrals,2026-07-26 14:04:26.267410-05:00,,False,66,28000.0,Waiting in queue. Sales has not followed up.
+68,Karen Decker,karen.decker68@example.com,+1-555-417-0805,Contacted,Website,2026-08-08 19:04:26.268419-05:00,2026-08-15 19:04:26.268419-05:00,False,67,18000.0,Reached once. No appointment set.
+69,Jeffrey Jones,jeffrey.jones69@example.com,+1-555-003-3092,Contacted,Facebook Ads,2026-07-21 15:04:26.268419-05:00,2026-07-23 15:04:26.268419-05:00,False,76,22000.0,Reached once. No appointment set.
+70,John Wells,john.wells70@example.com,+1-555-193-7452,Qualified,Google Ads,2026-08-07 22:04:26.268419-05:00,2026-08-10 22:04:26.268419-05:00,True,65,15000.0,Interested in a roof assessment.
+71,Catherine Stuart,catherine.stuart71@example.com,+1-555-124-1904,New,Google Ads,2026-07-28 12:04:26.269410-05:00,,False,90,8500.0,Waiting in queue. Sales has not followed up.
+72,Barbara Odonnell,barbara.odonnell72@example.com,+1-555-663-1931,New,Google Ads,2026-07-31 07:04:26.269410-05:00,,False,84,18000.0,Waiting in queue. Sales has not followed up.
+73,Heidi Turner,heidi.turner73@example.com,+1-555-919-0586,New,Google Ads,2026-08-20 18:04:26.269410-05:00,,False,91,15000.0,Waiting in queue. Sales has not followed up.
+74,Doris Jones,doris.jones74@example.com,+1-555-506-7165,New,Google Ads,2026-08-02 09:04:26.270411-05:00,,False,81,8500.0,Waiting in queue. Sales has not followed up.
+75,Cynthia Poole,cynthia.poole75@example.com,+1-555-262-8498,New,Facebook Ads,2026-08-08 16:04:26.270411-05:00,,False,95,12000.0,Waiting in queue. Sales has not followed up.
+76,Kim Marshall,kim.marshall76@example.com,+1-555-945-3147,New,Google Ads,2026-07-23 15:04:26.270411-05:00,,False,81,28000.0,Waiting in queue. Sales has not followed up.
+77,John Marshall,john.marshall77@example.com,+1-555-965-0752,New,Facebook Ads,2026-07-21 21:04:26.270411-05:00,,False,28,28000.0,Waiting in queue. Sales has not followed up.
+78,Tony Kelly,tony.kelly78@example.com,+1-555-454-9480,Contacted,Google Ads,2026-08-02 17:04:26.270411-05:00,2026-08-08 17:04:26.270411-05:00,False,45,15000.0,Reached once. No appointment set.
+79,Zachary Lee,zachary.lee79@example.com,+1-555-367-8377,New,Facebook Ads,2026-08-21 07:04:26.271410-05:00,,False,77,8500.0,Waiting in queue. Sales has not followed up.
+80,Shane Smith,shane.smith80@example.com,+1-555-436-3495,New,Google Ads,2026-08-14 21:04:26.271410-05:00,,False,84,8500.0,Waiting in queue. Sales has not followed up.
+81,Thomas Schmidt,thomas.schmidt81@example.com,+1-555-685-5744,New,Website,2026-05-31 20:04:26.271410-05:00,,False,88,28000.0,Waiting in queue. Sales has not followed up.
+82,John Martinez,john.martinez82@example.com,+1-555-351-8233,New,Website,2026-07-15 08:04:26.271410-05:00,,False,59,18000.0,Waiting in queue. Sales has not followed up.
+83,Joanna Hill,joanna.hill83@example.com,+1-555-989-4134,New,Website,2026-06-21 09:04:26.271410-05:00,,False,56,18000.0,Waiting in queue. Sales has not followed up.
+84,Jeremy White,jeremy.white84@example.com,+1-555-082-4008,New,Referrals,2026-07-17 20:04:26.272407-05:00,,False,74,12000.0,Waiting in queue. Sales has not followed up.
+85,Kelly Raymond,kelly.raymond85@example.com,+1-555-710-9477,New,Google Ads,2026-07-23 05:04:26.272407-05:00,,False,90,28000.0,Waiting in queue. Sales has not followed up.
+86,Scott Lopez,scott.lopez86@example.com,+1-555-047-1167,Contacted,Google Ads,2026-07-24 20:04:26.272407-05:00,2026-08-01 20:04:26.272407-05:00,False,33,15000.0,Reached once. No appointment set.
+87,Charles Soto,charles.soto87@example.com,+1-555-022-9413,Contacted,Website,2026-06-29 14:04:26.272407-05:00,2026-07-07 14:04:26.272407-05:00,False,89,15000.0,Reached once. No appointment set.
+88,David Duran,david.duran88@example.com,+1-555-999-3867,Qualified,Google Ads,2026-08-21 15:04:26.272407-05:00,2026-08-22 00:04:26.272407-05:00,False,63,22000.0,Interested in a roof assessment.
+89,Rebekah Evans,rebekah.evans89@example.com,+1-555-964-9909,New,Referrals,2026-07-21 20:04:26.272407-05:00,,False,82,22000.0,Waiting in queue. Sales has not followed up.
+90,Susan Garcia,susan.garcia90@example.com,+1-555-334-1232,New,Facebook Ads,2026-07-22 13:04:26.273407-05:00,,False,67,22000.0,Waiting in queue. Sales has not followed up.
+91,Andrea Moore,andrea.moore91@example.com,+1-555-679-7403,Contacted,Google Ads,2026-07-28 07:04:26.273407-05:00,2026-08-01 07:04:26.273407-05:00,False,73,18000.0,Reached once. No appointment set.
+92,Keith Campbell,keith.campbell92@example.com,+1-555-713-4936,Contacted,Referrals,2026-06-27 18:04:26.273407-05:00,2026-07-02 18:04:26.273407-05:00,False,55,22000.0,Reached once. No appointment set.
+93,Danny Walker,danny.walker93@example.com,+1-555-242-1024,New,Google Ads,2026-08-14 11:04:26.273407-05:00,,False,30,15000.0,Waiting in queue. Sales has not followed up.
+94,Brooke Holloway,brooke.holloway94@example.com,+1-555-471-7464,New,Google Ads,2026-07-29 09:04:26.273407-05:00,,False,73,18000.0,Waiting in queue. Sales has not followed up.
+95,Vincent Snyder,vincent.snyder95@example.com,+1-555-190-6594,Converted,Website,2026-05-29 04:04:26.273407-05:00,2026-05-30 04:04:26.273407-05:00,True,44,18000.0,Closed won after site assessment.
+96,Anthony Perez,anthony.perez96@example.com,+1-555-990-4902,New,Google Ads,2026-08-17 08:04:26.274406-05:00,,False,67,8500.0,Waiting in queue. Sales has not followed up.
+97,Thomas Pearson,thomas.pearson97@example.com,+1-555-429-6717,New,Google Ads,2026-07-25 10:04:26.274406-05:00,,False,37,22000.0,Waiting in queue. Sales has not followed up.
+98,Michael Cook,michael.cook98@example.com,+1-555-125-6746,Contacted,Facebook Ads,2026-07-24 00:04:26.274406-05:00,2026-08-01 00:04:26.274406-05:00,False,43,18000.0,Reached once. No appointment set.
+99,Lisa Pierce,lisa.pierce99@example.com,+1-555-715-4516,New,Facebook Ads,2026-07-11 20:04:26.274406-05:00,,False,34,18000.0,Waiting in queue. Sales has not followed up.
+100,Michelle Bryan,michelle.bryan100@example.com,+1-555-087-6038,Contacted,Referrals,2026-07-02 16:04:26.274406-05:00,2026-07-09 16:04:26.274406-05:00,True,68,22000.0,Reached once. No appointment set.
+101,Michael Avila,michael.avila101@example.com,+1-555-703-4824,New,Website,2026-07-02 04:04:26.275405-05:00,,False,35,15000.0,Waiting in queue. Sales has not followed up.
+102,Samuel Wolfe,samuel.wolfe102@example.com,+1-555-109-3248,Contacted,Google Ads,2026-07-25 07:04:26.275405-05:00,2026-08-01 07:04:26.275405-05:00,False,73,15000.0,Reached once. No appointment set.
+103,Alexander Russell,alexander.russell103@example.com,+1-555-317-1274,Converted,Website,2026-06-20 07:04:26.275405-05:00,2026-06-21 07:04:26.275405-05:00,True,29,22000.0,Closed won after site assessment.
+104,William Hill,william.hill104@example.com,+1-555-773-7826,New,Facebook Ads,2026-08-06 04:04:26.275405-05:00,,False,61,12000.0,Waiting in queue. Sales has not followed up.
+105,James Greene,james.greene105@example.com,+1-555-214-6584,New,Google Ads,2026-07-29 22:04:26.275405-05:00,,False,80,8500.0,Waiting in queue. Sales has not followed up.
+106,Lori Campbell,lori.campbell106@example.com,+1-555-499-7278,New,Referrals,2026-07-04 04:04:26.275405-05:00,,False,37,18000.0,Waiting in queue. Sales has not followed up.
+107,Todd Cook,todd.cook107@example.com,+1-555-867-5339,Lost,Referrals,2026-08-11 15:04:26.276406-05:00,2026-08-22 00:04:26.276406-05:00,False,28,8500.0,Unresponsive or chose a competitor.
+108,Patrick Chase,patrick.chase108@example.com,+1-555-605-7662,New,Facebook Ads,2026-08-18 15:04:26.276406-05:00,,False,70,15000.0,Waiting in queue. Sales has not followed up.
+109,Tyler Johnson,tyler.johnson109@example.com,+1-555-895-1718,Contacted,Website,2026-06-27 20:04:26.276406-05:00,2026-07-02 20:04:26.276406-05:00,False,56,22000.0,Reached once. No appointment set.
+110,Renee Smith,renee.smith110@example.com,+1-555-262-1745,New,Facebook Ads,2026-07-16 19:04:26.276406-05:00,,False,46,12000.0,Waiting in queue. Sales has not followed up.
+111,Cindy Sanders,cindy.sanders111@example.com,+1-555-158-6578,Qualified,Website,2026-08-11 05:04:26.276406-05:00,2026-08-13 05:04:26.276406-05:00,True,73,22000.0,Interested in a roof assessment.
+112,Barry Jones,barry.jones112@example.com,+1-555-431-6117,New,Referrals,2026-07-15 20:04:26.276406-05:00,,False,54,18000.0,Waiting in queue. Sales has not followed up.
+113,Garrett Evans,garrett.evans113@example.com,+1-555-005-0455,Qualified,Referrals,2026-07-12 16:04:26.277407-05:00,2026-07-13 16:04:26.277407-05:00,False,83,15000.0,Interested in a roof assessment.
+114,Ryan Sanchez,ryan.sanchez114@example.com,+1-555-692-2219,New,Google Ads,2026-08-07 15:04:26.277407-05:00,,False,94,12000.0,Waiting in queue. Sales has not followed up.
+115,Monica Harvey,monica.harvey115@example.com,+1-555-379-2374,Qualified,Facebook Ads,2026-08-17 10:04:26.277407-05:00,2026-08-20 10:04:26.277407-05:00,False,69,22000.0,Interested in a roof assessment.
+116,Steve Estrada,steve.estrada116@example.com,+1-555-748-2175,New,Google Ads,2026-08-08 16:04:26.277407-05:00,,False,83,15000.0,Waiting in queue. Sales has not followed up.
+117,Vanessa Evans,vanessa.evans117@example.com,+1-555-647-4367,New,Google Ads,2026-08-15 12:04:26.277407-05:00,,False,86,8500.0,Waiting in queue. Sales has not followed up.
+118,Daniel James,daniel.james118@example.com,+1-555-594-4064,New,Facebook Ads,2026-08-06 12:04:26.277407-05:00,,False,70,22000.0,Waiting in queue. Sales has not followed up.
+119,Alan Grimes,alan.grimes119@example.com,+1-555-097-4395,New,Facebook Ads,2026-08-03 15:04:26.278406-05:00,,False,27,28000.0,Waiting in queue. Sales has not followed up.
+120,Jeffery Lee,jeffery.lee120@example.com,+1-555-421-0470,Contacted,Facebook Ads,2026-07-27 16:04:26.278406-05:00,2026-08-04 16:04:26.278406-05:00,False,26,22000.0,Reached once. No appointment set.
+121,Bethany Oconnor,bethany.oconnor121@example.com,+1-555-145-6232,New,Google Ads,2026-07-31 23:04:26.278406-05:00,,False,88,15000.0,Waiting in queue. Sales has not followed up.
+122,Kristin Walter,kristin.walter122@example.com,+1-555-588-4247,Contacted,Google Ads,2026-07-28 17:04:26.278406-05:00,2026-08-04 17:04:26.278406-05:00,False,70,12000.0,Reached once. No appointment set.
+123,Tammy Phillips,tammy.phillips123@example.com,+1-555-517-1236,Contacted,Facebook Ads,2026-08-09 05:04:26.279411-05:00,2026-08-17 05:04:26.279411-05:00,False,57,28000.0,Reached once. No appointment set.
+124,Tammy Ballard,tammy.ballard124@example.com,+1-555-516-0481,Contacted,Facebook Ads,2026-07-10 20:04:26.279411-05:00,2026-07-17 20:04:26.279411-05:00,False,37,28000.0,Reached once. No appointment set.
+125,Shawn Chambers,shawn.chambers125@example.com,+1-555-496-5137,New,Facebook Ads,2026-08-19 15:04:26.280416-05:00,,False,81,8500.0,Waiting in queue. Sales has not followed up.
+126,Angel Henson,angel.henson126@example.com,+1-555-859-3174,Contacted,Facebook Ads,2026-07-15 13:04:26.280416-05:00,2026-07-19 13:04:26.280416-05:00,False,41,8500.0,Reached once. No appointment set.
+127,Debra Wilson,debra.wilson127@example.com,+1-555-004-7113,New,Website,2026-07-11 11:04:26.280416-05:00,,False,47,12000.0,Waiting in queue. Sales has not followed up.
+128,Paige Taylor,paige.taylor128@example.com,+1-555-758-6926,New,Facebook Ads,2026-08-13 07:04:26.280416-05:00,,False,71,22000.0,Waiting in queue. Sales has not followed up.
+129,Diana Bass,diana.bass129@example.com,+1-555-964-0537,New,Google Ads,2026-08-05 16:04:26.280416-05:00,,False,46,15000.0,Waiting in queue. Sales has not followed up.
+130,Sean Young,sean.young130@example.com,+1-555-515-8506,Lost,Facebook Ads,2026-07-22 15:04:26.281406-05:00,2026-08-10 15:04:26.281406-05:00,False,68,8500.0,Unresponsive or chose a competitor.
+131,Joshua Donaldson,joshua.donaldson131@example.com,+1-555-713-9005,New,Facebook Ads,2026-08-17 20:04:26.281406-05:00,,False,53,28000.0,Waiting in queue. Sales has not followed up.
+132,John Martinez,john.martinez132@example.com,+1-555-931-8393,Contacted,Google Ads,2026-07-29 12:04:26.281406-05:00,2026-08-06 12:04:26.281406-05:00,False,71,8500.0,Reached once. No appointment set.
+133,Lisa Hall,lisa.hall133@example.com,+1-555-290-4228,New,Google Ads,2026-08-10 00:04:26.281406-05:00,,False,58,22000.0,Waiting in queue. Sales has not followed up.
+134,John Thompson,john.thompson134@example.com,+1-555-020-5395,New,Website,2026-08-06 10:04:26.281406-05:00,,False,72,28000.0,Waiting in queue. Sales has not followed up.
+135,Alfred Baker,alfred.baker135@example.com,+1-555-268-1177,Contacted,Google Ads,2026-07-29 16:04:26.282408-05:00,2026-08-02 16:04:26.282408-05:00,False,73,28000.0,Reached once. No appointment set.
+136,Kimberly Palmer,kimberly.palmer136@example.com,+1-555-178-3908,Contacted,Google Ads,2026-08-18 17:04:26.283411-05:00,2026-08-22 00:04:26.283411-05:00,False,85,8500.0,Reached once. No appointment set.
+137,Kevin Schneider,kevin.schneider137@example.com,+1-555-007-6617,Converted,Facebook Ads,2026-07-17 14:04:26.283411-05:00,2026-07-18 14:04:26.283411-05:00,True,53,28000.0,Closed won after site assessment.
+138,Jennifer Wallace,jennifer.wallace138@example.com,+1-555-159-2124,New,Facebook Ads,2026-07-12 10:04:26.283411-05:00,,False,63,28000.0,Waiting in queue. Sales has not followed up.
+139,Claudia Richards,claudia.richards139@example.com,+1-555-569-8478,New,Website,2026-06-30 21:04:26.284412-05:00,,False,42,8500.0,Waiting in queue. Sales has not followed up.
+140,Catherine Garcia,catherine.garcia140@example.com,+1-555-183-6736,Contacted,Facebook Ads,2026-08-19 15:04:26.284412-05:00,2026-08-21 15:04:26.284412-05:00,False,88,8500.0,Reached once. No appointment set.
+141,Matthew Chavez,matthew.chavez141@example.com,+1-555-615-6545,New,Facebook Ads,2026-08-06 07:04:26.284412-05:00,,False,42,18000.0,Waiting in queue. Sales has not followed up.
+142,Stephanie Mcdaniel,stephanie.mcdaniel142@example.com,+1-555-711-1161,New,Facebook Ads,2026-07-23 13:04:26.284412-05:00,,False,94,18000.0,Waiting in queue. Sales has not followed up.
+143,Julie Watson,julie.watson143@example.com,+1-555-280-9885,New,Google Ads,2026-08-03 20:04:26.284412-05:00,,False,78,28000.0,Waiting in queue. Sales has not followed up.
+144,Elizabeth Jenkins,elizabeth.jenkins144@example.com,+1-555-604-9451,Contacted,Google Ads,2026-08-18 09:04:26.285409-05:00,2026-08-20 09:04:26.285409-05:00,False,77,15000.0,Reached once. No appointment set.
+145,Becky Lewis,becky.lewis145@example.com,+1-555-731-5851,Lost,Google Ads,2026-07-30 13:04:26.285409-05:00,2026-08-18 13:04:26.285409-05:00,False,52,18000.0,Unresponsive or chose a competitor.
+146,Kathryn Andrews,kathryn.andrews146@example.com,+1-555-689-9809,Contacted,Google Ads,2026-07-22 17:04:26.285409-05:00,2026-07-29 17:04:26.285409-05:00,False,71,8500.0,Reached once. No appointment set.
+147,Sarah Gallegos,sarah.gallegos147@example.com,+1-555-402-4455,New,Google Ads,2026-08-10 07:04:26.285409-05:00,,False,70,8500.0,Waiting in queue. Sales has not followed up.
+148,Adam Kane,adam.kane148@example.com,+1-555-961-2018,New,Referrals,2026-07-27 16:04:26.285409-05:00,,False,49,8500.0,Waiting in queue. Sales has not followed up.
+149,Jason Barnes,jason.barnes149@example.com,+1-555-525-4599,New,Google Ads,2026-07-22 10:04:26.286413-05:00,,False,36,28000.0,Waiting in queue. Sales has not followed up.
+150,Christopher Williams,christopher.williams150@example.com,+1-555-290-1476,Contacted,Referrals,2026-08-08 04:04:26.286413-05:00,2026-08-16 04:04:26.286413-05:00,True,27,8500.0,Reached once. No appointment set.
+151,Todd Ramos,todd.ramos151@example.com,+1-555-438-1561,Qualified,Referrals,2026-07-31 17:04:26.286413-05:00,2026-08-02 17:04:26.286413-05:00,True,41,22000.0,Interested in a roof assessment.
+152,Justin Gregory,justin.gregory152@example.com,+1-555-784-0369,Contacted,Website,2026-06-12 18:04:26.286413-05:00,2026-06-16 18:04:26.286413-05:00,False,52,12000.0,Reached once. No appointment set.
+153,Brian Harris,brian.harris153@example.com,+1-555-324-4510,Qualified,Website,2026-08-03 05:04:26.286413-05:00,2026-08-05 05:04:26.286413-05:00,False,25,15000.0,Interested in a roof assessment.
+154,Tyler Jordan,tyler.jordan154@example.com,+1-555-268-3885,Qualified,Referrals,2026-07-18 16:04:26.287406-05:00,2026-07-19 16:04:26.287406-05:00,True,47,8500.0,Interested in a roof assessment.
+155,Charles Hensley,charles.hensley155@example.com,+1-555-060-7159,Qualified,Google Ads,2026-08-10 17:04:26.287406-05:00,2026-08-12 17:04:26.287406-05:00,True,66,8500.0,Interested in a roof assessment.
+156,Ruben Sullivan,ruben.sullivan156@example.com,+1-555-641-6052,New,Referrals,2026-08-13 11:04:26.287406-05:00,,False,92,8500.0,Waiting in queue. Sales has not followed up.
+157,Laurie Montgomery,laurie.montgomery157@example.com,+1-555-516-1369,Contacted,Facebook Ads,2026-08-17 09:04:26.287406-05:00,2026-08-22 00:04:26.287406-05:00,False,82,15000.0,Reached once. No appointment set.
+158,Richard Miller,richard.miller158@example.com,+1-555-453-5218,Contacted,Facebook Ads,2026-07-15 21:04:26.287406-05:00,2026-07-18 21:04:26.287406-05:00,False,82,22000.0,Reached once. No appointment set.
+159,Cynthia Schmidt,cynthia.schmidt159@example.com,+1-555-355-2312,Contacted,Facebook Ads,2026-07-13 23:04:26.287406-05:00,2026-07-18 23:04:26.287406-05:00,False,91,15000.0,Reached once. No appointment set.
+160,Jonathan Thompson,jonathan.thompson160@example.com,+1-555-212-7799,Contacted,Website,2026-06-01 00:04:26.288407-05:00,2026-06-09 00:04:26.288407-05:00,False,32,18000.0,Reached once. No appointment set.
+161,Shane Glass,shane.glass161@example.com,+1-555-995-5271,New,Google Ads,2026-08-09 11:04:26.288407-05:00,,False,38,18000.0,Waiting in queue. Sales has not followed up.
+162,Taylor Welch,taylor.welch162@example.com,+1-555-490-5814,Lost,Facebook Ads,2026-07-07 10:04:26.288407-05:00,2026-07-22 10:04:26.288407-05:00,False,34,8500.0,Unresponsive or chose a competitor.
+163,Steven Johnson,steven.johnson163@example.com,+1-555-541-1998,New,Facebook Ads,2026-07-14 20:04:26.288407-05:00,,False,33,12000.0,Waiting in queue. Sales has not followed up.
+164,Patrick Carpenter,patrick.carpenter164@example.com,+1-555-079-3597,Contacted,Google Ads,2026-08-13 05:04:26.288407-05:00,2026-08-17 05:04:26.288407-05:00,False,95,28000.0,Reached once. No appointment set.
+165,Walter Rosario,walter.rosario165@example.com,+1-555-715-1820,New,Facebook Ads,2026-07-28 05:04:26.289411-05:00,,False,92,15000.0,Waiting in queue. Sales has not followed up.
+166,John Kim,john.kim166@example.com,+1-555-788-9255,Qualified,Google Ads,2026-08-07 08:04:26.289411-05:00,2026-08-08 08:04:26.289411-05:00,False,80,8500.0,Interested in a roof assessment.
+167,Samantha Hughes,samantha.hughes167@example.com,+1-555-590-5151,New,Website,2026-05-30 07:04:26.289411-05:00,,False,52,18000.0,Waiting in queue. Sales has not followed up.
+168,Angela Hughes,angela.hughes168@example.com,+1-555-492-5192,New,Referrals,2026-07-24 17:04:26.289411-05:00,,False,77,15000.0,Waiting in queue. Sales has not followed up.
+169,Sabrina Collins,sabrina.collins169@example.com,+1-555-629-1486,New,Google Ads,2026-07-26 10:04:26.289411-05:00,,False,76,18000.0,Waiting in queue. Sales has not followed up.
+170,Dawn Murphy,dawn.murphy170@example.com,+1-555-281-6850,New,Google Ads,2026-07-29 21:04:26.290407-05:00,,False,65,18000.0,Waiting in queue. Sales has not followed up.
+171,Michael White,michael.white171@example.com,+1-555-357-3322,New,Facebook Ads,2026-08-01 16:04:26.290407-05:00,,False,72,12000.0,Waiting in queue. Sales has not followed up.
+172,Chris Richard,chris.richard172@example.com,+1-555-188-8059,New,Referrals,2026-07-09 09:04:26.290407-05:00,,False,33,8500.0,Waiting in queue. Sales has not followed up.
+173,David Bennett,david.bennett173@example.com,+1-555-229-2706,New,Facebook Ads,2026-08-16 22:04:26.290407-05:00,,False,80,8500.0,Waiting in queue. Sales has not followed up.
+174,Michael Ball,michael.ball174@example.com,+1-555-794-7383,New,Google Ads,2026-07-29 13:04:26.290407-05:00,,False,41,22000.0,Waiting in queue. Sales has not followed up.
+175,Kyle Stokes,kyle.stokes175@example.com,+1-555-735-9774,New,Referrals,2026-08-18 06:04:26.290407-05:00,,False,67,28000.0,Waiting in queue. Sales has not followed up.
+176,Kimberly Shaw,kimberly.shaw176@example.com,+1-555-623-9240,Contacted,Referrals,2026-08-14 11:04:26.291405-05:00,2026-08-22 00:04:26.291405-05:00,False,70,28000.0,Reached once. No appointment set.
+177,Danielle Sawyer,danielle.sawyer177@example.com,+1-555-818-1412,Contacted,Google Ads,2026-08-08 23:04:26.291405-05:00,2026-08-12 23:04:26.291405-05:00,False,61,22000.0,Reached once. No appointment set.
+178,Joshua Whitehead,joshua.whitehead178@example.com,+1-555-261-3750,New,Website,2026-07-07 21:04:26.291405-05:00,,False,89,12000.0,Waiting in queue. Sales has not followed up.
+179,Robert Sanders,robert.sanders179@example.com,+1-555-536-1530,Contacted,Website,2026-08-02 09:04:26.291405-05:00,2026-08-06 09:04:26.291405-05:00,False,53,8500.0,Reached once. No appointment set.
+180,Lucas Garcia,lucas.garcia180@example.com,+1-555-522-0472,New,Facebook Ads,2026-07-17 13:04:26.291405-05:00,,False,39,15000.0,Waiting in queue. Sales has not followed up.
+181,Katherine Harrison,katherine.harrison181@example.com,+1-555-901-0432,New,Referrals,2026-07-16 17:04:26.292424-05:00,,False,79,22000.0,Waiting in queue. Sales has not followed up.
+182,Ana Acosta,ana.acosta182@example.com,+1-555-861-4341,Contacted,Google Ads,2026-07-28 05:04:26.293417-05:00,2026-08-04 05:04:26.293417-05:00,False,28,22000.0,Reached once. No appointment set.
+183,Brandon Barnes,brandon.barnes183@example.com,+1-555-971-1798,Contacted,Referrals,2026-06-29 16:04:26.293417-05:00,2026-07-03 16:04:26.293417-05:00,False,28,12000.0,Reached once. No appointment set.
+184,Allen Robertson,allen.robertson184@example.com,+1-555-324-6095,Contacted,Google Ads,2026-07-30 15:04:26.294410-05:00,2026-08-01 15:04:26.294410-05:00,False,68,15000.0,Reached once. No appointment set.
+185,John Butler,john.butler185@example.com,+1-555-185-1888,New,Facebook Ads,2026-08-10 20:04:26.294410-05:00,,False,76,8500.0,Waiting in queue. Sales has not followed up.
+186,Kristin Romero,kristin.romero186@example.com,+1-555-067-0654,New,Facebook Ads,2026-08-12 04:04:26.294410-05:00,,False,28,8500.0,Waiting in queue. Sales has not followed up.
+187,Julie Kelly,julie.kelly187@example.com,+1-555-153-1952,Qualified,Facebook Ads,2026-07-19 18:04:26.294410-05:00,2026-07-23 18:04:26.294410-05:00,True,73,18000.0,Interested in a roof assessment.
+188,Bradley Payne,bradley.payne188@example.com,+1-555-277-2217,New,Facebook Ads,2026-07-29 15:04:26.295406-05:00,,False,66,22000.0,Waiting in queue. Sales has not followed up.
+189,Benjamin Harris,benjamin.harris189@example.com,+1-555-305-4868,New,Referrals,2026-07-14 22:04:26.295406-05:00,,False,31,12000.0,Waiting in queue. Sales has not followed up.
+190,Thomas Johnson,thomas.johnson190@example.com,+1-555-345-0541,Contacted,Facebook Ads,2026-08-11 05:04:26.295406-05:00,2026-08-13 05:04:26.295406-05:00,False,31,28000.0,Reached once. No appointment set.
+191,Lauren Kim,lauren.kim191@example.com,+1-555-676-5277,New,Google Ads,2026-08-13 10:04:26.295406-05:00,,False,79,18000.0,Waiting in queue. Sales has not followed up.
+192,Michael Salinas,michael.salinas192@example.com,+1-555-416-1692,New,Google Ads,2026-08-02 10:04:26.295406-05:00,,False,78,15000.0,Waiting in queue. Sales has not followed up.
+193,Amy Morris,amy.morris193@example.com,+1-555-154-4796,Contacted,Google Ads,2026-08-15 08:04:26.295406-05:00,2026-08-20 08:04:26.295406-05:00,False,39,15000.0,Reached once. No appointment set.
+194,Garrett Wallace,garrett.wallace194@example.com,+1-555-705-9640,New,Facebook Ads,2026-08-14 15:04:26.296409-05:00,,False,87,22000.0,Waiting in queue. Sales has not followed up.
+195,Charles Walsh,charles.walsh195@example.com,+1-555-582-0297,New,Facebook Ads,2026-07-10 15:04:26.296409-05:00,,False,30,12000.0,Waiting in queue. Sales has not followed up.
+196,Austin Jones,austin.jones196@example.com,+1-555-556-9092,New,Referrals,2026-07-27 05:04:26.296409-05:00,,False,32,8500.0,Waiting in queue. Sales has not followed up.
+197,Erika Rush,erika.rush197@example.com,+1-555-571-9285,Contacted,Facebook Ads,2026-08-08 15:04:26.296409-05:00,2026-08-16 15:04:26.296409-05:00,False,52,12000.0,Reached once. No appointment set.
+198,Raymond Banks,raymond.banks198@example.com,+1-555-310-2786,New,Website,2026-07-20 15:04:26.296409-05:00,,False,66,8500.0,Waiting in queue. Sales has not followed up.
+199,Robin Wilson,robin.wilson199@example.com,+1-555-473-9473,Contacted,Facebook Ads,2026-08-21 09:04:26.297405-05:00,2026-08-22 00:04:26.297405-05:00,False,80,12000.0,Reached once. No appointment set.
+200,David Farrell,david.farrell200@example.com,+1-555-727-1551,Contacted,Google Ads,2026-08-09 07:04:26.297405-05:00,2026-08-15 07:04:26.297405-05:00,True,54,22000.0,Reached once. No appointment set.
+201,Andrea Roberts,andrea.roberts201@example.com,+1-555-422-5831,Contacted,Google Ads,2026-07-26 13:04:26.297405-05:00,2026-08-03 13:04:26.297405-05:00,False,34,18000.0,Reached once. No appointment set.
+202,Tracie Conner,tracie.conner202@example.com,+1-555-370-5895,New,Referrals,2026-07-05 23:04:26.297405-05:00,,False,80,8500.0,Waiting in queue. Sales has not followed up.
+203,Tanner Bird,tanner.bird203@example.com,+1-555-291-1467,Qualified,Referrals,2026-07-23 22:04:26.297405-05:00,2026-07-27 22:04:26.297405-05:00,False,65,22000.0,Interested in a roof assessment.
+204,Alicia Hammond,alicia.hammond204@example.com,+1-555-912-5177,Contacted,Google Ads,2026-07-30 04:04:26.297405-05:00,2026-08-01 04:04:26.297405-05:00,False,78,15000.0,Reached once. No appointment set.
+205,Erin Cooper,erin.cooper205@example.com,+1-555-892-2680,Converted,Website,2026-07-02 00:04:26.298412-05:00,2026-07-06 00:04:26.298412-05:00,True,66,12000.0,Closed won after site assessment.
+206,Marie Holmes,marie.holmes206@example.com,+1-555-422-5358,New,Google Ads,2026-07-26 13:04:26.299425-05:00,,False,36,18000.0,Waiting in queue. Sales has not followed up.
+207,Patty Singleton,patty.singleton207@example.com,+1-555-438-4249,Contacted,Google Ads,2026-07-25 21:04:26.299425-05:00,2026-07-31 21:04:26.299425-05:00,False,56,18000.0,Reached once. No appointment set.
+208,Amanda Shaw,amanda.shaw208@example.com,+1-555-299-2299,Contacted,Google Ads,2026-08-09 08:04:26.300419-05:00,2026-08-17 08:04:26.300419-05:00,False,35,18000.0,Reached once. No appointment set.
+209,Matthew Bradshaw,matthew.bradshaw209@example.com,+1-555-001-0943,New,Facebook Ads,2026-08-02 14:04:26.300419-05:00,,False,53,15000.0,Waiting in queue. Sales has not followed up.
+210,Katie Butler,katie.butler210@example.com,+1-555-078-4473,Contacted,Facebook Ads,2026-08-11 22:04:26.300419-05:00,2026-08-13 22:04:26.300419-05:00,False,90,28000.0,Reached once. No appointment set.
+211,Linda Cohen,linda.cohen211@example.com,+1-555-471-0276,New,Facebook Ads,2026-07-19 08:04:26.300419-05:00,,False,49,15000.0,Waiting in queue. Sales has not followed up.
+212,Todd Harris,todd.harris212@example.com,+1-555-925-5562,Contacted,Referrals,2026-07-30 04:04:26.300419-05:00,2026-08-01 04:04:26.300419-05:00,False,43,12000.0,Reached once. No appointment set.
+213,Kathleen Robertson,kathleen.robertson213@example.com,+1-555-153-7147,Contacted,Website,2026-08-03 16:04:26.301418-05:00,2026-08-09 16:04:26.301418-05:00,False,50,12000.0,Reached once. No appointment set.
+214,John Davis,john.davis214@example.com,+1-555-469-6325,Qualified,Facebook Ads,2026-08-12 04:04:26.301418-05:00,2026-08-16 04:04:26.301418-05:00,True,34,12000.0,Interested in a roof assessment.
+215,Sarah Griffith,sarah.griffith215@example.com,+1-555-327-8774,New,Referrals,2026-07-16 06:04:26.301418-05:00,,False,82,28000.0,Waiting in queue. Sales has not followed up.
+216,Tyler Davis,tyler.davis216@example.com,+1-555-687-3395,Contacted,Google Ads,2026-07-23 06:04:26.301418-05:00,2026-07-27 06:04:26.301418-05:00,False,66,28000.0,Reached once. No appointment set.
+217,Brandon Campbell,brandon.campbell217@example.com,+1-555-974-8016,Contacted,Google Ads,2026-08-17 10:04:26.301418-05:00,2026-08-22 00:04:26.301418-05:00,False,33,18000.0,Reached once. No appointment set.
+218,Dennis Baker,dennis.baker218@example.com,+1-555-565-0609,New,Facebook Ads,2026-07-12 15:04:26.302420-05:00,,False,60,22000.0,Waiting in queue. Sales has not followed up.
+219,Anna Cox,anna.cox219@example.com,+1-555-416-8784,New,Google Ads,2026-08-20 13:04:26.302420-05:00,,False,89,8500.0,Waiting in queue. Sales has not followed up.
+220,Marcia Hanson,marcia.hanson220@example.com,+1-555-912-1655,New,Google Ads,2026-08-12 10:04:26.302420-05:00,,False,82,8500.0,Waiting in queue. Sales has not followed up.
+221,Angela Diaz,angela.diaz221@example.com,+1-555-239-8680,Contacted,Website,2026-08-14 13:04:26.302420-05:00,2026-08-21 13:04:26.302420-05:00,False,61,8500.0,Reached once. No appointment set.
+222,Brandon Taylor,brandon.taylor222@example.com,+1-555-578-7298,Qualified,Google Ads,2026-07-25 22:04:26.303417-05:00,2026-07-29 22:04:26.303417-05:00,False,89,18000.0,Interested in a roof assessment.
+223,Donald Velazquez,donald.velazquez223@example.com,+1-555-526-9495,Contacted,Google Ads,2026-07-22 23:04:26.303417-05:00,2026-07-29 23:04:26.303417-05:00,False,82,22000.0,Reached once. No appointment set.
+224,William Hicks,william.hicks224@example.com,+1-555-794-7055,New,Referrals,2026-08-09 14:04:26.303417-05:00,,False,85,22000.0,Waiting in queue. Sales has not followed up.
+225,Emily Whitney,emily.whitney225@example.com,+1-555-940-9749,Qualified,Website,2026-08-02 23:04:26.303417-05:00,2026-08-05 23:04:26.303417-05:00,False,82,8500.0,Interested in a roof assessment.
+226,Becky Griffith,becky.griffith226@example.com,+1-555-972-8962,Contacted,Google Ads,2026-08-19 08:04:26.303417-05:00,2026-08-22 00:04:26.303417-05:00,False,47,8500.0,Reached once. No appointment set.
+227,Lorraine Allen,lorraine.allen227@example.com,+1-555-913-0756,New,Google Ads,2026-07-30 10:04:26.303417-05:00,,False,81,22000.0,Waiting in queue. Sales has not followed up.
+228,Edward Vaughn,edward.vaughn228@example.com,+1-555-689-7028,Contacted,Referrals,2026-07-19 05:04:26.304415-05:00,2026-07-23 05:04:26.304415-05:00,False,45,15000.0,Reached once. No appointment set.
+229,Jared Nguyen,jared.nguyen229@example.com,+1-555-786-5278,Qualified,Google Ads,2026-07-23 15:04:26.304415-05:00,2026-07-26 15:04:26.304415-05:00,False,74,18000.0,Interested in a roof assessment.
+230,Matthew Gomez,matthew.gomez230@example.com,+1-555-497-3348,Converted,Facebook Ads,2026-08-18 04:04:26.304415-05:00,2026-08-21 04:04:26.304415-05:00,True,67,8500.0,Closed won after site assessment.
+231,Kenneth David,kenneth.david231@example.com,+1-555-443-7575,Qualified,Facebook Ads,2026-08-15 07:04:26.304415-05:00,2026-08-18 07:04:26.304415-05:00,False,74,15000.0,Interested in a roof assessment.
+232,Ann Michael,ann.michael232@example.com,+1-555-441-9866,New,Facebook Ads,2026-07-10 05:04:26.304415-05:00,,False,44,15000.0,Waiting in queue. Sales has not followed up.
+233,Loretta Blevins,loretta.blevins233@example.com,+1-555-240-4157,New,Google Ads,2026-08-19 06:04:26.305416-05:00,,False,43,15000.0,Waiting in queue. Sales has not followed up.
+234,Diana Burgess,diana.burgess234@example.com,+1-555-338-4842,Contacted,Facebook Ads,2026-08-02 04:04:26.305416-05:00,2026-08-08 04:04:26.305416-05:00,False,75,12000.0,Reached once. No appointment set.
+235,Daniel Yang,daniel.yang235@example.com,+1-555-330-8330,Contacted,Referrals,2026-07-07 22:04:26.305416-05:00,2026-07-12 22:04:26.305416-05:00,False,64,22000.0,Reached once. No appointment set.
+236,Craig Rivera,craig.rivera236@example.com,+1-555-712-0826,Lost,Facebook Ads,2026-07-11 14:04:26.305416-05:00,2026-07-18 14:04:26.305416-05:00,False,41,28000.0,Unresponsive or chose a competitor.
+237,Denise Gilmore,denise.gilmore237@example.com,+1-555-773-4540,Converted,Facebook Ads,2026-07-11 11:04:26.305416-05:00,2026-07-12 11:04:26.305416-05:00,True,90,15000.0,Closed won after site assessment.
+238,Rebecca Davis,rebecca.davis238@example.com,+1-555-938-0262,Qualified,Google Ads,2026-08-10 15:04:26.305416-05:00,2026-08-13 15:04:26.305416-05:00,False,48,12000.0,Interested in a roof assessment.
+239,Sarah Johnson,sarah.johnson239@example.com,+1-555-672-4004,New,Facebook Ads,2026-07-21 18:04:26.306416-05:00,,False,53,12000.0,Waiting in queue. Sales has not followed up.
+240,Ashley Rodriguez,ashley.rodriguez240@example.com,+1-555-547-8872,New,Google Ads,2026-08-17 22:04:26.306416-05:00,,False,62,8500.0,Waiting in queue. Sales has not followed up.
+241,Melissa Mcdonald,melissa.mcdonald241@example.com,+1-555-315-2742,Contacted,Google Ads,2026-08-05 07:04:26.306416-05:00,2026-08-12 07:04:26.306416-05:00,False,92,8500.0,Reached once. No appointment set.
+242,Alexis Rogers,alexis.rogers242@example.com,+1-555-493-2966,New,Referrals,2026-07-31 05:04:26.306416-05:00,,False,41,22000.0,Waiting in queue. Sales has not followed up.
+243,Zachary Miller,zachary.miller243@example.com,+1-555-122-7530,New,Google Ads,2026-08-09 20:04:26.306416-05:00,,False,45,12000.0,Waiting in queue. Sales has not followed up.
+244,Jose Young,jose.young244@example.com,+1-555-454-9904,New,Facebook Ads,2026-07-08 05:04:26.306416-05:00,,False,46,28000.0,Waiting in queue. Sales has not followed up.
+245,Desiree Schwartz,desiree.schwartz245@example.com,+1-555-017-4268,Contacted,Google Ads,2026-08-07 23:04:26.307416-05:00,2026-08-14 23:04:26.307416-05:00,False,77,15000.0,Reached once. No appointment set.
+246,Sandra Barron,sandra.barron246@example.com,+1-555-414-5933,Converted,Referrals,2026-07-06 17:04:26.307416-05:00,2026-07-09 17:04:26.307416-05:00,True,81,22000.0,Closed won after site assessment.
+247,Susan Mendoza,susan.mendoza247@example.com,+1-555-795-6878,New,Google Ads,2026-07-28 10:04:26.307416-05:00,,False,54,22000.0,Waiting in queue. Sales has not followed up.
+248,Laurie Petersen,laurie.petersen248@example.com,+1-555-391-8785,New,Facebook Ads,2026-08-06 15:04:26.307416-05:00,,False,85,12000.0,Waiting in queue. Sales has not followed up.
+249,Christian Elliott,christian.elliott249@example.com,+1-555-088-3982,Contacted,Facebook Ads,2026-07-29 06:04:26.307416-05:00,2026-08-06 06:04:26.307416-05:00,False,81,18000.0,Reached once. No appointment set.
+250,Franklin Bond,franklin.bond250@example.com,+1-555-713-9718,New,Referrals,2026-08-03 12:04:26.308417-05:00,,False,89,22000.0,Waiting in queue. Sales has not followed up.
+251,Sean Brown,sean.brown251@example.com,+1-555-286-7908,Contacted,Google Ads,2026-08-08 19:04:26.308417-05:00,2026-08-11 19:04:26.308417-05:00,False,50,22000.0,Reached once. No appointment set.
+252,Steven Roman,steven.roman252@example.com,+1-555-064-0391,New,Google Ads,2026-07-25 16:04:26.308417-05:00,,False,31,28000.0,Waiting in queue. Sales has not followed up.
+253,Brandon Cooper,brandon.cooper253@example.com,+1-555-180-1704,Contacted,Google Ads,2026-08-06 13:04:26.308417-05:00,2026-08-13 13:04:26.308417-05:00,False,95,8500.0,Reached once. No appointment set.
+254,Robert Mack,robert.mack254@example.com,+1-555-656-7661,Qualified,Facebook Ads,2026-07-19 21:04:26.308417-05:00,2026-07-21 21:04:26.308417-05:00,True,61,8500.0,Interested in a roof assessment.
+255,Felicia Stanley,felicia.stanley255@example.com,+1-555-825-1286,Qualified,Facebook Ads,2026-07-20 20:04:26.309424-05:00,2026-07-22 20:04:26.309424-05:00,False,80,8500.0,Interested in a roof assessment.
+256,Allison Luna,allison.luna256@example.com,+1-555-300-4786,Qualified,Google Ads,2026-07-24 13:04:26.309424-05:00,2026-07-25 13:04:26.309424-05:00,True,28,18000.0,Interested in a roof assessment.
+257,Amanda Morrow,amanda.morrow257@example.com,+1-555-375-2431,New,Google Ads,2026-08-10 17:04:26.309424-05:00,,False,74,8500.0,Waiting in queue. Sales has not followed up.
+258,Antonio Keller,antonio.keller258@example.com,+1-555-903-3119,Contacted,Facebook Ads,2026-07-29 17:04:26.310420-05:00,2026-07-31 17:04:26.310420-05:00,False,28,15000.0,Reached once. No appointment set.
+259,Arthur Harper,arthur.harper259@example.com,+1-555-030-6738,Contacted,Google Ads,2026-07-26 04:04:26.310420-05:00,2026-07-29 04:04:26.310420-05:00,False,67,12000.0,Reached once. No appointment set.
+260,Jeff Shields,jeff.shields260@example.com,+1-555-028-4395,Contacted,Facebook Ads,2026-08-19 15:04:26.311419-05:00,2026-08-22 00:04:26.311419-05:00,False,85,28000.0,Reached once. No appointment set.
+261,Barbara Barton,barbara.barton261@example.com,+1-555-534-2836,Contacted,Google Ads,2026-08-17 09:04:26.311419-05:00,2026-08-19 09:04:26.311419-05:00,False,82,22000.0,Reached once. No appointment set.
+262,Kevin Brown,kevin.brown262@example.com,+1-555-926-8705,Contacted,Google Ads,2026-07-24 22:04:26.311419-05:00,2026-07-27 22:04:26.311419-05:00,False,27,15000.0,Reached once. No appointment set.
+263,Shelly Powers,shelly.powers263@example.com,+1-555-856-6246,New,Google Ads,2026-07-26 20:04:26.311419-05:00,,False,95,28000.0,Waiting in queue. Sales has not followed up.
+264,Ivan Medina,ivan.medina264@example.com,+1-555-334-2708,New,Referrals,2026-07-14 08:04:26.311419-05:00,,False,79,8500.0,Waiting in queue. Sales has not followed up.
+265,Robert Butler,robert.butler265@example.com,+1-555-826-3435,New,Facebook Ads,2026-08-03 17:04:26.311419-05:00,,False,63,8500.0,Waiting in queue. Sales has not followed up.
+266,Deborah Nielsen,deborah.nielsen266@example.com,+1-555-518-3046,Contacted,Referrals,2026-08-18 17:04:26.312417-05:00,2026-08-22 00:04:26.312417-05:00,False,78,28000.0,Reached once. No appointment set.
+267,Emily Morrison,emily.morrison267@example.com,+1-555-139-8373,New,Google Ads,2026-08-02 10:04:26.312417-05:00,,False,33,8500.0,Waiting in queue. Sales has not followed up.
+268,Molly Cook,molly.cook268@example.com,+1-555-033-1739,Converted,Google Ads,2026-07-26 09:04:26.312417-05:00,2026-07-28 09:04:26.312417-05:00,True,93,8500.0,Closed won after site assessment.
+269,Jane Sanders,jane.sanders269@example.com,+1-555-385-4678,New,Facebook Ads,2026-07-07 20:04:26.312417-05:00,,False,62,18000.0,Waiting in queue. Sales has not followed up.
+270,Deborah Parker,deborah.parker270@example.com,+1-555-587-7175,New,Google Ads,2026-08-21 05:04:26.312417-05:00,,False,70,12000.0,Waiting in queue. Sales has not followed up.
+271,Robin Wood,robin.wood271@example.com,+1-555-609-3204,New,Google Ads,2026-08-03 11:04:26.312417-05:00,,False,48,28000.0,Waiting in queue. Sales has not followed up.
+272,Angela Silva,angela.silva272@example.com,+1-555-642-3536,Converted,Google Ads,2026-07-31 22:04:26.312417-05:00,2026-08-01 22:04:26.312417-05:00,True,92,15000.0,Closed won after site assessment.
+273,Ashley Sanchez,ashley.sanchez273@example.com,+1-555-854-7772,New,Website,2026-06-15 07:04:26.312417-05:00,,False,89,22000.0,Waiting in queue. Sales has not followed up.
+274,Jessica Bell,jessica.bell274@example.com,+1-555-287-2808,Qualified,Facebook Ads,2026-07-18 00:04:26.312417-05:00,2026-07-19 00:04:26.312417-05:00,False,74,18000.0,Interested in a roof assessment.
+275,Arthur Bradford,arthur.bradford275@example.com,+1-555-006-2312,Contacted,Facebook Ads,2026-07-29 16:04:26.313920-05:00,2026-08-06 16:04:26.313920-05:00,True,27,15000.0,Reached once. No appointment set.
+276,Albert Wagner,albert.wagner276@example.com,+1-555-509-9770,Qualified,Google Ads,2026-08-19 13:04:26.313920-05:00,2026-08-20 13:04:26.313920-05:00,False,55,28000.0,Interested in a roof assessment.
+277,Adam Arnold,adam.arnold277@example.com,+1-555-008-4840,Lost,Google Ads,2026-07-29 14:04:26.313920-05:00,2026-08-14 14:04:26.313920-05:00,False,42,8500.0,Unresponsive or chose a competitor.
+278,Wayne Wolfe,wayne.wolfe278@example.com,+1-555-621-1823,Contacted,Website,2026-06-13 14:04:26.314940-05:00,2026-06-18 14:04:26.314940-05:00,False,47,28000.0,Reached once. No appointment set.
+279,James Fox,james.fox279@example.com,+1-555-546-1567,New,Facebook Ads,2026-07-08 09:04:26.314940-05:00,,False,48,12000.0,Waiting in queue. Sales has not followed up.
+280,Annette Branch,annette.branch280@example.com,+1-555-341-0166,New,Google Ads,2026-08-19 10:04:26.314940-05:00,,False,29,15000.0,Waiting in queue. Sales has not followed up.
+281,Nicholas Alvarez,nicholas.alvarez281@example.com,+1-555-021-7659,New,Facebook Ads,2026-08-09 23:04:26.315931-05:00,,False,50,8500.0,Waiting in queue. Sales has not followed up.
+282,Tiffany Dickson,tiffany.dickson282@example.com,+1-555-803-3974,New,Facebook Ads,2026-08-01 15:04:26.315931-05:00,,False,90,18000.0,Waiting in queue. Sales has not followed up.
+283,Brandon Jones,brandon.jones283@example.com,+1-555-489-0250,Contacted,Google Ads,2026-07-26 07:04:26.315931-05:00,2026-07-28 07:04:26.315931-05:00,False,85,15000.0,Reached once. No appointment set.
+284,Suzanne Matthews,suzanne.matthews284@example.com,+1-555-614-2939,Contacted,Google Ads,2026-07-28 04:04:26.315931-05:00,2026-08-01 04:04:26.315931-05:00,False,49,15000.0,Reached once. No appointment set.
+285,Mary Price,mary.price285@example.com,+1-555-856-2185,New,Facebook Ads,2026-08-18 04:04:26.316930-05:00,,False,67,15000.0,Waiting in queue. Sales has not followed up.
+286,Brian Kim,brian.kim286@example.com,+1-555-159-9965,Contacted,Google Ads,2026-08-18 13:04:26.316930-05:00,2026-08-22 00:04:26.316930-05:00,False,80,18000.0,Reached once. No appointment set.
+287,Anthony Nelson,anthony.nelson287@example.com,+1-555-773-5866,Contacted,Referrals,2026-07-24 12:04:26.316930-05:00,2026-07-29 12:04:26.316930-05:00,False,68,12000.0,Reached once. No appointment set.
+288,Jacob Willis,jacob.willis288@example.com,+1-555-619-4311,Qualified,Website,2026-05-25 09:04:26.317930-05:00,2026-05-28 09:04:26.317930-05:00,False,72,22000.0,Interested in a roof assessment.
+289,Joseph James,joseph.james289@example.com,+1-555-265-5110,Qualified,Google Ads,2026-07-29 11:04:26.317930-05:00,2026-08-03 11:04:26.317930-05:00,False,35,18000.0,Interested in a roof assessment.
+290,Sherry Wallace,sherry.wallace290@example.com,+1-555-412-1267,New,Referrals,2026-08-10 07:04:26.317930-05:00,,False,62,15000.0,Waiting in queue. Sales has not followed up.
+291,Angela Hunt,angela.hunt291@example.com,+1-555-101-5819,Converted,Google Ads,2026-08-18 22:04:26.317930-05:00,2026-08-21 22:04:26.317930-05:00,True,66,28000.0,Closed won after site assessment.
+292,Carly Nguyen,carly.nguyen292@example.com,+1-555-604-6618,Converted,Google Ads,2026-08-12 10:04:26.317930-05:00,2026-08-16 10:04:26.317930-05:00,True,79,12000.0,Closed won after site assessment.
+293,Rebecca Spence,rebecca.spence293@example.com,+1-555-982-6224,New,Google Ads,2026-08-10 10:04:26.317930-05:00,,False,30,28000.0,Waiting in queue. Sales has not followed up.
+294,Kevin Snyder,kevin.snyder294@example.com,+1-555-126-4647,New,Website,2026-07-07 05:04:26.318942-05:00,,False,80,15000.0,Waiting in queue. Sales has not followed up.
+295,Kirsten Ward,kirsten.ward295@example.com,+1-555-379-9371,New,Referrals,2026-07-12 23:04:26.318942-05:00,,False,34,28000.0,Waiting in queue. Sales has not followed up.
+296,Derek Smith,derek.smith296@example.com,+1-555-659-6575,New,Facebook Ads,2026-07-12 12:04:26.318942-05:00,,False,71,22000.0,Waiting in queue. Sales has not followed up.
+297,Ryan Colon,ryan.colon297@example.com,+1-555-924-5937,New,Referrals,2026-07-01 19:04:26.318942-05:00,,False,28,12000.0,Waiting in queue. Sales has not followed up.
+298,Leon Oconnell,leon.oconnell298@example.com,+1-555-547-9356,Qualified,Facebook Ads,2026-07-14 10:04:26.318942-05:00,2026-07-15 10:04:26.318942-05:00,True,29,12000.0,Interested in a roof assessment.
+299,Juan Hartman,juan.hartman299@example.com,+1-555-519-3982,Contacted,Google Ads,2026-08-01 13:04:26.318942-05:00,2026-08-07 13:04:26.318942-05:00,False,71,18000.0,Reached once. No appointment set.
+300,Erin Pierce,erin.pierce300@example.com,+1-555-737-4167,New,Google Ads,2026-08-20 05:04:26.319937-05:00,,False,44,28000.0,Waiting in queue. Sales has not followed up.
+301,Donald Turner,donald.turner301@example.com,+1-555-426-6179,Qualified,Google Ads,2026-08-07 13:04:26.319937-05:00,2026-08-08 13:04:26.319937-05:00,False,72,18000.0,Interested in a roof assessment.
+302,Timothy Morales,timothy.morales302@example.com,+1-555-868-0589,New,Facebook Ads,2026-07-19 13:04:26.319937-05:00,,False,75,15000.0,Waiting in queue. Sales has not followed up.
+303,Danielle Miller,danielle.miller303@example.com,+1-555-352-9096,Contacted,Google Ads,2026-08-01 16:04:26.319937-05:00,2026-08-03 16:04:26.319937-05:00,False,56,8500.0,Reached once. No appointment set.
+304,Tammy Rivera,tammy.rivera304@example.com,+1-555-610-1438,New,Google Ads,2026-07-29 19:04:26.319937-05:00,,False,88,22000.0,Waiting in queue. Sales has not followed up.
+305,Julie Grant,julie.grant305@example.com,+1-555-937-5679,Contacted,Google Ads,2026-08-09 07:04:26.319937-05:00,2026-08-17 07:04:26.319937-05:00,False,40,15000.0,Reached once. No appointment set.
+306,Hannah Hernandez,hannah.hernandez306@example.com,+1-555-071-4611,Contacted,Facebook Ads,2026-08-05 10:04:26.320936-05:00,2026-08-09 10:04:26.320936-05:00,False,52,22000.0,Reached once. No appointment set.
+307,Marie Cross,marie.cross307@example.com,+1-555-545-7387,New,Google Ads,2026-07-30 09:04:26.320936-05:00,,False,50,8500.0,Waiting in queue. Sales has not followed up.
+308,Michael Davis,michael.davis308@example.com,+1-555-751-4010,New,Google Ads,2026-08-17 22:04:26.320936-05:00,,False,82,12000.0,Waiting in queue. Sales has not followed up.
+309,Melinda Wong,melinda.wong309@example.com,+1-555-238-2825,New,Google Ads,2026-07-24 10:04:26.320936-05:00,,False,36,28000.0,Waiting in queue. Sales has not followed up.
+310,Anita Mullen,anita.mullen310@example.com,+1-555-362-2660,Contacted,Referrals,2026-06-28 14:04:26.320936-05:00,2026-06-30 14:04:26.320936-05:00,False,69,28000.0,Reached once. No appointment set.
+311,Jo Ware,jo.ware311@example.com,+1-555-796-6033,New,Referrals,2026-07-17 07:04:26.321936-05:00,,False,62,15000.0,Waiting in queue. Sales has not followed up.
+312,Joshua Padilla,joshua.padilla312@example.com,+1-555-191-8255,Contacted,Website,2026-08-01 04:04:26.321936-05:00,2026-08-07 04:04:26.321936-05:00,False,47,15000.0,Reached once. No appointment set.
+313,James Wilson,james.wilson313@example.com,+1-555-785-9696,Converted,Google Ads,2026-08-14 21:04:26.321936-05:00,2026-08-16 21:04:26.321936-05:00,True,50,12000.0,Closed won after site assessment.
+314,Brenda Bailey,brenda.bailey314@example.com,+1-555-792-4991,Lost,Facebook Ads,2026-07-22 00:04:26.321936-05:00,2026-08-07 00:04:26.321936-05:00,False,71,22000.0,Unresponsive or chose a competitor.
+315,Emily Edwards,emily.edwards315@example.com,+1-555-341-2528,New,Google Ads,2026-08-07 07:04:26.321936-05:00,,False,41,22000.0,Waiting in queue. Sales has not followed up.
+316,Paul Carlson,paul.carlson316@example.com,+1-555-966-2782,New,Referrals,2026-06-26 22:04:26.321936-05:00,,False,33,15000.0,Waiting in queue. Sales has not followed up.
+317,Angela Burns,angela.burns317@example.com,+1-555-225-7905,New,Google Ads,2026-08-09 09:04:26.322936-05:00,,False,92,18000.0,Waiting in queue. Sales has not followed up.
+318,Stephanie Washington,stephanie.washington318@example.com,+1-555-368-8767,Converted,Google Ads,2026-07-28 11:04:26.322936-05:00,2026-07-31 11:04:26.322936-05:00,True,34,12000.0,Closed won after site assessment.
+319,Robert Larsen,robert.larsen319@example.com,+1-555-721-9034,New,Google Ads,2026-08-01 22:04:26.322936-05:00,,False,82,18000.0,Waiting in queue. Sales has not followed up.
+320,Antonio Walker,antonio.walker320@example.com,+1-555-427-9788,Converted,Website,2026-05-26 08:04:26.322936-05:00,2026-05-28 08:04:26.322936-05:00,True,69,12000.0,Closed won after site assessment.
+321,Daniel Wilson,daniel.wilson321@example.com,+1-555-858-0783,New,Google Ads,2026-07-28 20:04:26.322936-05:00,,False,80,22000.0,Waiting in queue. Sales has not followed up.
+322,Veronica Garcia,veronica.garcia322@example.com,+1-555-340-7451,New,Google Ads,2026-07-23 23:04:26.322936-05:00,,False,40,22000.0,Waiting in queue. Sales has not followed up.
+323,Scott Mcknight,scott.mcknight323@example.com,+1-555-339-5962,New,Website,2026-08-02 15:04:26.323937-05:00,,False,46,12000.0,Waiting in queue. Sales has not followed up.
+324,Christina Glover,christina.glover324@example.com,+1-555-309-5849,Qualified,Google Ads,2026-08-11 17:04:26.323937-05:00,2026-08-14 17:04:26.323937-05:00,False,69,22000.0,Interested in a roof assessment.
+325,Amber Morris,amber.morris325@example.com,+1-555-449-4812,Contacted,Google Ads,2026-08-13 18:04:26.323937-05:00,2026-08-16 18:04:26.323937-05:00,True,95,15000.0,Reached once. No appointment set.
+326,Sydney Floyd,sydney.floyd326@example.com,+1-555-042-2325,New,Facebook Ads,2026-07-12 15:04:26.323937-05:00,,False,93,8500.0,Waiting in queue. Sales has not followed up.
+327,Maria Juarez,maria.juarez327@example.com,+1-555-672-9466,Contacted,Referrals,2026-07-20 04:04:26.323937-05:00,2026-07-26 04:04:26.323937-05:00,False,46,22000.0,Reached once. No appointment set.
+328,Shannon Schultz,shannon.schultz328@example.com,+1-555-168-4577,Lost,Website,2026-08-02 19:04:26.323937-05:00,2026-08-08 19:04:26.323937-05:00,False,68,22000.0,Unresponsive or chose a competitor.
+329,Mark Smith,mark.smith329@example.com,+1-555-175-1863,New,Referrals,2026-07-01 00:04:26.324936-05:00,,False,35,8500.0,Waiting in queue. Sales has not followed up.
+330,Tammy Summers,tammy.summers330@example.com,+1-555-745-4589,Qualified,Website,2026-05-31 06:04:26.324936-05:00,2026-06-02 06:04:26.324936-05:00,False,58,28000.0,Interested in a roof assessment.
+331,David Phelps,david.phelps331@example.com,+1-555-500-1701,New,Facebook Ads,2026-07-26 05:04:26.324936-05:00,,False,28,18000.0,Waiting in queue. Sales has not followed up.
+332,Sarah Moore,sarah.moore332@example.com,+1-555-706-3242,Qualified,Referrals,2026-06-26 04:04:26.324936-05:00,2026-06-29 04:04:26.324936-05:00,True,94,15000.0,Interested in a roof assessment.
+333,Nancy Mcdowell,nancy.mcdowell333@example.com,+1-555-154-1520,Contacted,Facebook Ads,2026-07-09 12:04:26.325944-05:00,2026-07-11 12:04:26.325944-05:00,False,63,18000.0,Reached once. No appointment set.
+334,Randy Torres,randy.torres334@example.com,+1-555-361-1037,New,Google Ads,2026-07-30 23:04:26.325944-05:00,,False,45,18000.0,Waiting in queue. Sales has not followed up.
+335,Christian Wheeler,christian.wheeler335@example.com,+1-555-870-0516,New,Google Ads,2026-08-08 09:04:26.325944-05:00,,False,84,12000.0,Waiting in queue. Sales has not followed up.
+336,Heather Woods,heather.woods336@example.com,+1-555-361-1155,New,Facebook Ads,2026-07-31 05:04:26.325944-05:00,,False,43,15000.0,Waiting in queue. Sales has not followed up.
+337,Nicole Taylor,nicole.taylor337@example.com,+1-555-221-8909,New,Google Ads,2026-07-25 14:04:26.326937-05:00,,False,69,18000.0,Waiting in queue. Sales has not followed up.
+338,Debra Alexander,debra.alexander338@example.com,+1-555-326-9731,New,Google Ads,2026-08-17 13:04:26.326937-05:00,,False,90,22000.0,Waiting in queue. Sales has not followed up.
+339,Peggy Taylor,peggy.taylor339@example.com,+1-555-196-5652,Contacted,Facebook Ads,2026-08-15 14:04:26.326937-05:00,2026-08-17 14:04:26.326937-05:00,False,55,18000.0,Reached once. No appointment set.
+340,John Newman,john.newman340@example.com,+1-555-389-9940,Qualified,Google Ads,2026-08-13 10:04:26.326937-05:00,2026-08-14 10:04:26.326937-05:00,True,56,12000.0,Interested in a roof assessment.
+341,Melanie Barrett,melanie.barrett341@example.com,+1-555-438-9836,New,Google Ads,2026-07-22 12:04:26.327937-05:00,,False,78,12000.0,Waiting in queue. Sales has not followed up.
+342,Kenneth Brown,kenneth.brown342@example.com,+1-555-376-1379,Contacted,Referrals,2026-06-27 19:04:26.327937-05:00,2026-07-04 19:04:26.327937-05:00,False,66,22000.0,Reached once. No appointment set.
+343,Chad Oneal,chad.oneal343@example.com,+1-555-055-2696,New,Google Ads,2026-08-11 18:04:26.327937-05:00,,False,45,18000.0,Waiting in queue. Sales has not followed up.
+344,Michael Vega,michael.vega344@example.com,+1-555-710-9104,New,Referrals,2026-07-20 10:04:26.327937-05:00,,False,88,15000.0,Waiting in queue. Sales has not followed up.
+345,Jason Livingston,jason.livingston345@example.com,+1-555-684-8666,New,Google Ads,2026-08-07 00:04:26.327937-05:00,,False,36,18000.0,Waiting in queue. Sales has not followed up.
+346,Christopher Herrera,christopher.herrera346@example.com,+1-555-924-1418,New,Google Ads,2026-08-05 10:04:26.327937-05:00,,False,55,12000.0,Waiting in queue. Sales has not followed up.
+347,Samantha Mccann,samantha.mccann347@example.com,+1-555-285-6914,New,Referrals,2026-07-15 13:04:26.328936-05:00,,False,31,8500.0,Waiting in queue. Sales has not followed up.
+348,Holly Blair,holly.blair348@example.com,+1-555-303-1617,New,Website,2026-07-16 09:04:26.328936-05:00,,False,85,15000.0,Waiting in queue. Sales has not followed up.
+349,Cheryl Brown,cheryl.brown349@example.com,+1-555-210-2027,New,Facebook Ads,2026-07-19 00:04:26.328936-05:00,,False,38,18000.0,Waiting in queue. Sales has not followed up.
+350,Stephanie Mills,stephanie.mills350@example.com,+1-555-425-2410,Converted,Google Ads,2026-08-17 16:04:26.328936-05:00,2026-08-20 16:04:26.328936-05:00,True,71,18000.0,Closed won after site assessment.

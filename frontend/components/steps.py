@@ -12,6 +12,7 @@ try:
     from frontend.components.metrics import render_analysis_charts
     from frontend.flow import FlowStep
     from frontend.formatters import format_pct, operator_is_valid, sanitize_operator
+    from frontend.jobs import queue_diagnose
 except ImportError:
     from api_client import AgentAPI
     from components.approval import render_decision_queue
@@ -20,6 +21,7 @@ except ImportError:
     from components.metrics import render_analysis_charts
     from flow import FlowStep
     from formatters import format_pct, operator_is_valid, sanitize_operator
+    from jobs import queue_diagnose
 
 SCENARIO = (
     "We are spending $8,000 every month on advertising, but our sales team is struggling "
@@ -79,40 +81,39 @@ def render_step_one(*, api_ok: bool, db_ok: bool, company_id: int) -> None:
         st.warning("Enter at least two characters for the operator audit name.")
 
 
-def render_step_two(*, api_ok: bool, run_diagnosis) -> None:
+def _queue_scenario() -> None:
+    queue_diagnose(st.session_state, SCENARIO)
+
+
+def _queue_custom() -> None:
+    queue_diagnose(st.session_state, st.session_state.get("custom_request") or "")
+
+
+def render_step_two(*, api_ok: bool, busy: bool = False) -> None:
     st.markdown("**SolarTech scenario (assessment brief)**")
     st.write(SCENARIO)
-    if st.button("Run SolarTech scenario", type="primary", disabled=not api_ok):
-        with st.spinner(
-            "Running the agent graph: classify → analyze → retrieve → diagnose → recommend…"
-        ):
-            run_diagnosis(SCENARIO)
-        st.rerun()
+    st.button(
+        "Run SolarTech scenario",
+        type="primary",
+        disabled=not api_ok or busy,
+        on_click=_queue_scenario,
+    )
 
     with st.expander("Optional: describe a different operations problem"):
         render_chat(st.session_state.messages)
-        prompt = st.text_area(
+        st.text_area(
             "Your request",
             max_chars=8000,
             placeholder="Describe another operations problem…",
             label_visibility="collapsed",
+            key="custom_request",
+            disabled=busy,
         )
-        if st.button("Submit custom request", disabled=not api_ok):
-            text = (prompt or "").strip()
-            if len(text) < 3:
-                st.warning("Enter at least three characters.")
-            elif not api_ok:
-                st.session_state.messages.append(
-                    {
-                        "role": "assistant",
-                        "content": "The operations API is offline. Start FastAPI, then retry.",
-                    }
-                )
-                st.rerun()
-            else:
-                with st.spinner("The agent is working…"):
-                    run_diagnosis(text)
-                st.rerun()
+        st.button(
+            "Submit custom request",
+            disabled=not api_ok or busy,
+            on_click=_queue_custom,
+        )
 
     st.markdown("**Inside this run**")
     st.markdown(INTERNAL_RUN)
@@ -169,7 +170,7 @@ def render_step_six() -> None:
         st.caption("Deterministic fallback diagnosis — CRM numbers are still live.")
 
 
-def render_step_seven(api: AgentAPI) -> None:
+def render_step_seven(api: AgentAPI, *, busy: bool = False) -> None:
     pending = st.session_state.pending_approval
     if pending:
         render_decision_queue(
@@ -177,6 +178,7 @@ def render_step_seven(api: AgentAPI) -> None:
             pending["thread_id"],
             pending["recommendations"],
             st.session_state.operator,
+            busy=busy,
         )
         return
     if st.session_state.last_decision == "approved":

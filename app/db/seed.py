@@ -45,6 +45,13 @@ SOURCE_MAX_AGE_DAYS = {
     "Website": 90,
 }
 
+DROP_VIEWS_SQL = """
+DROP VIEW IF EXISTS ads_vs_pipeline;
+DROP VIEW IF EXISTS lead_summary;
+DROP VIEW IF EXISTS stale_leads;
+DROP VIEW IF EXISTS source_performance;
+"""
+
 VIEWS_SQL = """
 CREATE OR REPLACE VIEW lead_summary AS
 SELECT status, COUNT(*) AS quantity,
@@ -81,9 +88,19 @@ def _expand(counts: dict[str, int]) -> list[str]:
     return values
 
 
+def _drop_reporting_views() -> None:
+    with engine.connect() as conn:
+        for statement in DROP_VIEWS_SQL.split(";"):
+            sql = statement.strip()
+            if sql:
+                conn.execute(text(sql))
+        conn.commit()
+
+
 def reset_schema() -> None:
     try:
         ensure_pgvector()
+        _drop_reporting_views()
         Base.metadata.drop_all(bind=engine)
         Base.metadata.create_all(bind=engine)
         ensure_company_ops_settings()

@@ -2,7 +2,13 @@
 
 from __future__ import annotations
 
+import copy
 from typing import Any
+
+try:
+    from frontend.jobs import idle_job
+except ImportError:
+    from jobs import idle_job
 
 SESSION_DEFAULTS: dict[str, Any] = {
     "messages": [],
@@ -24,6 +30,8 @@ SESSION_DEFAULTS: dict[str, Any] = {
     "flow_step": 1,
     "hitl_stage": "select",
     "hitl_selected_id": None,
+    "ui_job": idle_job(),
+    "ui_notice": None,
 }
 
 # Widget keys Streamlit owns. Deleting them mid-render causes removeChild errors.
@@ -35,13 +43,20 @@ WIDGET_KEYS = (
     "operator_name",
     "selected_recommendation",
     "confirm_sensitive_action",
+    "custom_request",
 )
+
+
+def _clone_default(value: Any) -> Any:
+    if isinstance(value, (list, dict)):
+        return copy.deepcopy(value)
+    return value
 
 
 def ensure_session(state: Any) -> None:
     for key, default in SESSION_DEFAULTS.items():
         if key not in state:
-            state[key] = default if not isinstance(default, list) else list(default)
+            state[key] = _clone_default(default)
 
 
 def apply_pending_reset(state: Any) -> bool:
@@ -52,7 +67,7 @@ def apply_pending_reset(state: Any) -> bool:
     for key in list(state.keys()):
         del state[key]
     for key, default in SESSION_DEFAULTS.items():
-        state[key] = default if not isinstance(default, list) else list(default)
+        state[key] = _clone_default(default)
     state["operator"] = operator
     return True
 
