@@ -5,8 +5,13 @@
 TRUNCATE action_logs, interactions, knowledge_documents, ads_campaigns, leads, companies
     RESTART IDENTITY CASCADE;
 
-INSERT INTO companies (name, industry, ads_budget)
-VALUES ('SolarTech Solutions', 'Renewable Energy', 8000.00);
+INSERT INTO companies (name, industry, ads_budget, ops_settings)
+VALUES (
+    'SolarTech Solutions',
+    'Renewable Energy',
+    8000.00,
+    '{"follow_up_sla_hours": 24}'::jsonb
+);
 
 INSERT INTO ads_campaigns (company_id, platform, month, spend, impressions, clicks, leads_generated, cost_per_lead)
 VALUES

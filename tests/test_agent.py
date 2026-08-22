@@ -30,10 +30,13 @@ def test_fallback_diagnosis_blames_followup_not_ads() -> None:
 
 def test_recommendations_always_require_approval() -> None:
     recs = _fallback_recommendations({"analysis": {"never_contacted": 180}, "ads_performance": {}, "diagnosis": "x"})
-    assert len(recs) == 3
+    assert len(recs) == 6
     assert all(rec["requires_approval"] is True for rec in recs)
     assert {rec["action_type"] for rec in recs} >= {
         "create_follow_up_campaign",
+        "assign_speed_to_lead_sla",
+        "enroll_nurture_cadence",
+        "recycle_stale_leads",
         "reallocate_ads_budget",
         "send_ops_email",
     }

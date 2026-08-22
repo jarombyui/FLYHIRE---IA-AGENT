@@ -13,6 +13,7 @@ from app.rag.retriever import retrieve_context
 from app.tools.actions import execute_approved_action, reject_action
 from app.tools.ads import get_ads_performance
 from app.tools.analysis import analyze_lead_data
+from app.tools.catalog import CATALOG_ACTION_TYPES
 from app.utils.llm import get_chat_model
 
 SYSTEM_PROMPT = """You are FlyHire Connect's AI Business Operations Agent.
@@ -205,7 +206,50 @@ def _fallback_recommendations(state: AgentState) -> list[dict[str, Any]]:
             "risk": "medium",
             "requires_approval": True,
             "action_type": "create_follow_up_campaign",
+            "writes": "Creates up to 40 CRM follow-up tasks and may mark New leads as Contacted.",
             "params": {"limit": 40, "task_type": "call"},
+        },
+        {
+            "id": "rec_sla",
+            "title": "Publish a 15-minute paid / 24-hour speed-to-lead SLA",
+            "description": (
+                "Write the follow-up policy on the SolarTech tenant: paid leads contacted in 15 minutes, "
+                "all other new leads within 24 hours. This is the operating rule before any media change."
+            ),
+            "impact": "Gives sales and marketing one shared SLA to measure against.",
+            "risk": "low",
+            "requires_approval": True,
+            "action_type": "assign_speed_to_lead_sla",
+            "writes": "Updates companies.ops_settings.speed_to_lead. No lead rows are changed.",
+            "params": {"paid_minutes": 15, "other_hours": 24},
+        },
+        {
+            "id": "rec_nurture",
+            "title": "Enroll a 25-lead recapture cadence (15–45 day backlog)",
+            "description": (
+                "Create nurture tasks for New leads that are 15–45 days old and still uncontacted. "
+                "Do not blast the entire list."
+            ),
+            "impact": "Works the middle of the backlog without burning older records.",
+            "risk": "medium",
+            "requires_approval": True,
+            "action_type": "enroll_nurture_cadence",
+            "writes": "Creates up to 25 CRM nurture tasks.",
+            "params": {"limit": 25, "task_type": "nurture"},
+        },
+        {
+            "id": "rec_recycle",
+            "title": "Recycle up to 20 stale New leads older than 45 days",
+            "description": (
+                "Close-lost the oldest untouched New records with a reason code so reporting stays honest. "
+                "High-score recent leads are not in this slice."
+            ),
+            "impact": "Stops the 350-lead list from looking larger than the working queue.",
+            "risk": "high",
+            "requires_approval": True,
+            "action_type": "recycle_stale_leads",
+            "writes": "Sets up to 20 leads to Lost and writes recycle interactions.",
+            "params": {"limit": 20, "reason": "stale_uncontacted_over_45_days"},
         },
         {
             "id": "rec_budget",
@@ -219,6 +263,7 @@ def _fallback_recommendations(state: AgentState) -> list[dict[str, Any]]:
             "risk": "high",
             "requires_approval": True,
             "action_type": "reallocate_ads_budget",
+            "writes": "Simulated ads draft only. No live media account is modified.",
             "params": {
                 "from_platform": "Facebook Ads",
                 "to_platform": "Google Ads",
@@ -236,6 +281,7 @@ def _fallback_recommendations(state: AgentState) -> list[dict[str, Any]]:
             "risk": "low",
             "requires_approval": True,
             "action_type": "send_ops_email",
+            "writes": "Simulated mailbox only. No external email is sent.",
             "params": {
                 "subject": "SolarTech: appointment rate is a follow-up problem, not an ads problem",
                 "body": state.get("diagnosis") or "",
@@ -245,28 +291,37 @@ def _fallback_recommendations(state: AgentState) -> list[dict[str, Any]]:
 
 
 def recommender_node(state: AgentState) -> AgentState:
+    catalog = _fallback_recommendations(state)
     parsed = _invoke_json(
-        f"""Propose exactly 3 actionable recommendations.
-Each must include id, title, description, impact, risk (low|medium|high),
-requires_approval (true), action_type (create_follow_up_campaign|reallocate_ads_budget|send_ops_email),
-and params.
+        f"""Rewrite titles and descriptions for this fixed action catalog.
+Do not add, remove, or change id or action_type.
+Each item must keep requires_approval true.
+Allowed action_type values: {", ".join(CATALOG_ACTION_TYPES)}
 Return JSON: {{"recommendations": [...] }}
 
+Catalog: {json.dumps(catalog)}
 Root cause: {state.get("root_cause")}
 Diagnosis: {state.get("diagnosis")}
-Analysis: {json.dumps(state.get("analysis") or {})}
-Ads: {json.dumps(state.get("ads_performance") or {})}
 """
     )
-    recommendations = None
+    recommendations = catalog
     llm_used = False
-    if parsed and isinstance(parsed.get("recommendations"), list) and parsed["recommendations"]:
-        recommendations = parsed["recommendations"]
-        for rec in recommendations:
-            rec["requires_approval"] = True
+    if parsed and isinstance(parsed.get("recommendations"), list):
+        by_id = {str(item.get("id")): item for item in parsed["recommendations"] if item.get("id")}
+        merged = []
+        for rec in catalog:
+            overlay = by_id.get(str(rec["id"])) or {}
+            item = dict(rec)
+            if overlay.get("title"):
+                item["title"] = overlay["title"]
+            if overlay.get("description"):
+                item["description"] = overlay["description"]
+            item["requires_approval"] = True
+            item["action_type"] = rec["action_type"]
+            item["id"] = rec["id"]
+            merged.append(item)
+        recommendations = merged
         llm_used = True
-    if not recommendations:
-        recommendations = _fallback_recommendations(state)
 
     summary = (
         f"## Diagnosis\n\n{state.get('diagnosis')}\n\n"

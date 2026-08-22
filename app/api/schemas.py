@@ -15,6 +15,7 @@ class ChatResponse(BaseModel):
     thread_id: str
     messages: list[dict[str, Any]]
     intent: Optional[str] = None
+    intent_confidence: Optional[float] = None
     analysis: Optional[dict[str, Any]] = None
     ads_performance: Optional[dict[str, Any]] = None
     context: Optional[list[dict[str, Any]]] = None
@@ -33,8 +34,15 @@ class ApprovalRequest(BaseModel):
     thread_id: str = Field(..., min_length=8, max_length=80)
     approved: bool
     action_id: Optional[str] = Field(default=None, max_length=80)
-    decided_by: str = Field(default="human_operator", min_length=2, max_length=80)
+    decided_by: str = Field(
+        default="human_operator",
+        min_length=2,
+        max_length=80,
+        pattern=r"^[A-Za-z0-9._\- ]+$",
+    )
     modifications: Optional[dict[str, Any]] = None
+    confirmation: str = Field(default="", max_length=40)
+    selected_action: Optional[dict[str, Any]] = None
 
 
 class ApprovalResponse(BaseModel):

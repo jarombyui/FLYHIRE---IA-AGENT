@@ -8,6 +8,21 @@ import requests
 
 _HOST_RE = re.compile(r"https?://[^\s]+", re.IGNORECASE)
 _SECRET_RE = re.compile(r"(sk-|api[_-]?key|password|token)=?\S+", re.IGNORECASE)
+_OPERATOR_RE = re.compile(r"[^a-zA-Z0-9._\- ]+")
+
+
+def _http_detail(exc: requests.HTTPError) -> str:
+    response = getattr(exc, "response", None)
+    if response is None:
+        return ""
+    try:
+        payload = response.json()
+    except ValueError:
+        return ""
+    if isinstance(payload, dict):
+        detail = payload.get("detail")
+        return detail if isinstance(detail, str) else ""
+    return ""
 
 
 def sanitize_user_error(exc: BaseException) -> str:
@@ -18,10 +33,13 @@ def sanitize_user_error(exc: BaseException) -> str:
         return "The agent took too long to respond. Retry the same request."
     if isinstance(exc, requests.HTTPError):
         status = exc.response.status_code if exc.response is not None else None
-        if status == 404:
-            return "That decision session expired. Run the diagnosis again."
-        if status == 400:
-            return "The selected action is no longer valid. Choose another option."
+        detail = _http_detail(exc).lower()
+        if status == 404 or "thread" in detail or "unknown thread" in detail:
+            return "That decision session expired. Run Step 2 again (do not reload the API mid-approval)."
+        if "execute" in detail:
+            return "Type EXECUTE on the confirm screen, then click Execute."
+        if status == 400 or "action" in detail:
+            return "That action is not in the current session. Run Step 2 again, then review it."
         return "The API rejected the request. Check application logs."
     return "The request could not be completed. Check application logs."
 
@@ -50,3 +68,14 @@ def format_pct(value: float | int | None) -> str:
     if value is None:
         return "—"
     return f"{float(value):.1f}%"
+
+
+def sanitize_operator(name: str | None) -> str:
+    """Keep audit actor names free of HTML, secrets, and control characters."""
+    cleaned = _OPERATOR_RE.sub("", name or "")
+    cleaned = " ".join(cleaned.split())
+    return cleaned[:80]
+
+
+def operator_is_valid(name: str | None) -> bool:
+    return len(sanitize_operator(name)) >= 2

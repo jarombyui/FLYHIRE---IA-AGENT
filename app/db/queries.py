@@ -68,3 +68,30 @@ STALE_LEADS_SQL = text(
     LIMIT :limit
     """
 )
+
+NURTURE_LEADS_SQL = text(
+    """
+    SELECT id, name, email, source, status, lead_score, created_at, last_contacted_at
+    FROM leads
+    WHERE company_id = :company_id
+      AND status = 'New'
+      AND last_contacted_at IS NULL
+      AND created_at < NOW() - INTERVAL '15 days'
+      AND created_at >= NOW() - INTERVAL '45 days'
+    ORDER BY lead_score DESC, created_at ASC
+    LIMIT :limit
+    """
+)
+
+RECYCLE_LEADS_SQL = text(
+    """
+    SELECT id, name, email, source, status, lead_score, created_at, last_contacted_at
+    FROM leads
+    WHERE company_id = :company_id
+      AND status = 'New'
+      AND last_contacted_at IS NULL
+      AND created_at < NOW() - INTERVAL '45 days'
+    ORDER BY created_at ASC
+    LIMIT :limit
+    """
+)

@@ -44,3 +44,15 @@ def ensure_pgvector() -> None:
             "Embeddings stay in JSONB and RAG uses cosine similarity. ({})",
             exc,
         )
+
+
+def ensure_company_ops_settings() -> None:
+    """Add companies.ops_settings on existing databases without a full reseed."""
+    if not getattr(settings, "is_postgres", True):
+        return
+    try:
+        with engine.connect() as conn:
+            conn.execute(text("ALTER TABLE companies ADD COLUMN IF NOT EXISTS ops_settings JSONB"))
+            conn.commit()
+    except Exception as exc:
+        logger.warning("Could not ensure companies.ops_settings: {}", exc)

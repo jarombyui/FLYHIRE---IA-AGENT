@@ -107,6 +107,7 @@ def main() -> int:
             "action_id": follow.get("id"),
             "approved": True,
             "decided_by": "assessment_test",
+            "confirmation": "EXECUTE",
         },
         timeout=60,
     )

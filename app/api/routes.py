@@ -13,8 +13,9 @@ from sqlalchemy import text
 from app.agents.graph import get_agent_graph
 from app.api.schemas import ApprovalRequest, ApprovalResponse, ChatRequest, ChatResponse
 from app.db.session import engine
-from app.tools.analysis import analyze_lead_data
 from app.tools.ads import get_ads_performance
+from app.tools.analysis import analyze_lead_data
+from app.tools.catalog import ALLOWED_ACTIONS, CONFIRMATION_TOKEN
 
 router = APIRouter()
 
@@ -37,6 +38,7 @@ def _snapshot(state_values: dict[str, Any], thread_id: str, status: str) -> Chat
         thread_id=thread_id,
         messages=_message_payload(state_values.get("messages") or []),
         intent=state_values.get("intent"),
+        intent_confidence=state_values.get("intent_confidence"),
         analysis=state_values.get("analysis"),
         ads_performance=state_values.get("ads_performance"),
         context=state_values.get("context"),
@@ -50,6 +52,20 @@ def _snapshot(state_values: dict[str, Any], thread_id: str, status: str) -> Chat
         status=status,
         error=state_values.get("error"),
     )
+
+
+def _resolve_selected_action(request: ApprovalRequest, recommendations: list) -> dict[str, Any] | None:
+    action_id = str(request.action_id or "")
+    for rec in recommendations or []:
+        if str(rec.get("id") or "") == action_id:
+            return rec
+    snapshot = request.selected_action or {}
+    action_type = str(snapshot.get("action_type") or "")
+    if action_type in ALLOWED_ACTIONS and (
+        not action_id or str(snapshot.get("id") or "") == action_id
+    ):
+        return snapshot
+    return None
 
 
 @router.get("/health")
@@ -105,12 +121,16 @@ def approve(request: ApprovalRequest) -> ApprovalResponse:
     values = snapshot.values
     recommendations = values.get("recommendations") or []
     selected = None
-    if request.action_id:
-        selected = next((rec for rec in recommendations if rec.get("id") == request.action_id), None)
-        if selected is None:
-            raise HTTPException(status_code=400, detail="Unknown action_id")
-    elif request.approved and recommendations:
-        selected = recommendations[0]
+    if request.approved:
+        if not request.action_id:
+            raise HTTPException(status_code=400, detail="action_id is required to approve")
+        if request.confirmation != CONFIRMATION_TOKEN:
+            raise HTTPException(status_code=400, detail="Type EXECUTE to confirm a sensitive write")
+    selected = _resolve_selected_action(request, recommendations)
+    if request.approved and selected is None:
+        raise HTTPException(status_code=400, detail="Unknown action_id")
+    if request.action_id and selected is None and not request.approved:
+        selected = {"id": request.action_id, "action_type": "unspecified", "params": {}}
 
     if request.modifications and selected:
         selected = {**selected, "params": {**(selected.get("params") or {}), **request.modifications}}

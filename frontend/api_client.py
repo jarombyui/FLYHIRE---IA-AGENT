@@ -49,15 +49,21 @@ class AgentAPI:
         action_id: str,
         approved: bool,
         decided_by: str,
+        confirmation: str = "",
+        selected_action: dict[str, Any] | None = None,
     ) -> dict[str, Any]:
+        payload: dict[str, Any] = {
+            "thread_id": thread_id,
+            "action_id": action_id,
+            "approved": bool(approved),
+            "decided_by": decided_by.strip() or "human_operator",
+            "confirmation": confirmation,
+        }
+        if selected_action:
+            payload["selected_action"] = selected_action
         response = requests.post(
             f"{self.base_url}/api/approve",
-            json={
-                "thread_id": thread_id,
-                "action_id": action_id,
-                "approved": bool(approved),
-                "decided_by": decided_by.strip() or "human_operator",
-            },
+            json=payload,
             timeout=APPROVE_TIMEOUT,
         )
         response.raise_for_status()

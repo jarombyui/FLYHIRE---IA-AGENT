@@ -68,13 +68,13 @@ def render_analysis_charts(analysis: dict | None, ads: dict | None) -> None:
             data=[go.Pie(labels=status_df["status"], values=status_df["leads"], hole=0.45, marker=dict(colors=colors))]
         )
         fig.update_layout(title="Pipeline by status", **PLOTLY_LAYOUT)
-        left.plotly_chart(fig, use_container_width=True)
+        left.plotly_chart(fig, width="stretch")
     if source:
         source_df = pd.DataFrame({"source": list(source.keys()), "leads": list(source.values())})
         fig = px.bar(source_df, x="source", y="leads", title="Lead volume by source")
         fig.update_traces(marker_color=SOURCE_COLOR)
         fig.update_layout(**PLOTLY_LAYOUT)
-        right.plotly_chart(fig, use_container_width=True)
+        right.plotly_chart(fig, width="stretch")
 
     breakdown = analysis.get("source_breakdown") or []
     if breakdown:
@@ -88,14 +88,14 @@ def render_analysis_charts(analysis: dict | None, ads: dict | None) -> None:
             color_discrete_map={"appointments": "#1F7A6B", "never_contacted": "#C47B17"},
         )
         fig.update_layout(**PLOTLY_LAYOUT)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     if ads and ads.get("campaigns"):
         ads_df = pd.DataFrame(ads["campaigns"])
         fig = px.bar(ads_df, x="platform", y="spend", title="Ad spend by platform")
         fig.update_traces(marker_color="#1F4E79")
         fig.update_layout(**PLOTLY_LAYOUT)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
         st.caption(
             f"Blended CPL {format_money(ads.get('cost_per_lead'))} · "
             f"estimated wasted spend on uncontacted paid leads {format_money(ads.get('estimated_wasted_spend'))}"

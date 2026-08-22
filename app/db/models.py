@@ -30,6 +30,7 @@ class Company(Base):
     name: Mapped[str] = mapped_column(String(255), nullable=False)
     industry: Mapped[str | None] = mapped_column(String(100))
     ads_budget: Mapped[float | None] = mapped_column(Float)
+    ops_settings: Mapped[dict | None] = mapped_column(JSONB)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utcnow)
 
     leads: Mapped[list["Lead"]] = relationship(back_populates="company")

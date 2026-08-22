@@ -6,6 +6,7 @@ CREATE TABLE IF NOT EXISTS companies (
     name VARCHAR(255) NOT NULL,
     industry VARCHAR(100),
     ads_budget DOUBLE PRECISION,
+    ops_settings JSONB,
     created_at TIMESTAMPTZ DEFAULT NOW()
 );
 

@@ -82,6 +82,17 @@ def reallocate_budget(company_id: int, from_platform: str, to_platform: str, amo
     }
 
 
+def pause_facebook_ads(company_id: int) -> dict:
+    """Simulated pause — logged, not pushed to a live ads account."""
+    logger.info("Simulated Facebook Ads pause company={}", company_id)
+    return {
+        "status": "simulated",
+        "company_id": company_id,
+        "platform": "Facebook Ads",
+        "message": "Draft change: pause Facebook Ads. No live ads account was modified.",
+    }
+
+
 @tool
 def get_ads_performance_tool(company_id: int) -> dict:
     """Return monthly advertising performance and estimated wasted spend."""

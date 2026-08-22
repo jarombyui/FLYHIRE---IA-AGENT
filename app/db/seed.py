@@ -9,12 +9,14 @@ from pathlib import Path
 
 import pandas as pd
 from faker import Faker
-from loguru import logger
 from sqlalchemy import text
+from sqlalchemy.exc import OperationalError
 
 from app.db.models import AdsCampaign, Base, Company, Interaction, Lead
-from app.db.session import SessionLocal, engine, ensure_pgvector
+from app.db.session import SessionLocal, engine, ensure_company_ops_settings, ensure_pgvector
 from app.rag.knowledge_base import ingest_documents
+from app.utils.config import settings
+from app.utils.logger import logger
 
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
 
@@ -80,9 +82,19 @@ def _expand(counts: dict[str, int]) -> list[str]:
 
 
 def reset_schema() -> None:
-    ensure_pgvector()
-    Base.metadata.drop_all(bind=engine)
-    Base.metadata.create_all(bind=engine)
+    try:
+        ensure_pgvector()
+        Base.metadata.drop_all(bind=engine)
+        Base.metadata.create_all(bind=engine)
+        ensure_company_ops_settings()
+    except OperationalError as exc:
+        logger.error(
+            "Cannot connect to {}. Create flyhire_db first (see SETUP.md). "
+            "Docker: docker compose up -d. Local: python -m app.db.bootstrap. {}",
+            settings.DATABASE_URL,
+            exc,
+        )
+        raise SystemExit(1) from exc
     with engine.connect() as conn:
         for statement in VIEWS_SQL.split(";"):
             sql = statement.strip()
@@ -190,6 +202,7 @@ def seed() -> None:
             name="SolarTech Solutions",
             industry="Renewable Energy",
             ads_budget=8000.0,
+            ops_settings={"follow_up_sla_hours": 24},
         )
         session.add(company)
         session.flush()

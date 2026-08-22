@@ -18,6 +18,7 @@ class Settings(BaseSettings):
     )
 
     DATABASE_URL: str = "postgresql://flyhire_user:flyhire_pass@localhost:5432/flyhire_db"
+    POSTGRES_ADMIN_URL: str = ""
     OPENAI_API_KEY: str = ""
     DEEPSEEK_API_KEY: str = ""
     ANTHROPIC_API_KEY: str = ""
